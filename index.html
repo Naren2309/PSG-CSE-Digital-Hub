@@ -849,62 +849,62 @@
 
 </div>
 
-<!-- Thought of the Day: Computing Pioneer -->
-
-<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/40 shadow-sm relative overflow-hidden">
-
-<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pb-4 border-b border-outline-variant/30">
-
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-  <div class="flex items-center gap-2 text-secondary text-title-md font-title-md font-semibold">
-    <span class="material-symbols-outlined text-secondary">format_quote</span>
-    <span>Daily Technical Legend</span>
-    <span id="pioneer-date-badge" class="text-xs bg-secondary-fixed text-on-secondary-fixed px-2.5 py-0.5 rounded-full font-bold ml-2">Updated Daily</span>
+<!-- Thought of the Day: Modern Tech Visionary & Innovator -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/40 shadow-sm relative overflow-hidden space-y-4">
+  <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-outline-variant/30">
+    <div class="flex items-center gap-2.5">
+      <div class="w-8 h-8 rounded-lg bg-secondary/20 flex items-center justify-center text-primary">
+        <span class="material-symbols-outlined text-secondary text-[20px]">lightbulb</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-2">
+          <h3 class="text-title-md font-title-md text-primary font-bold">Tech Visionary of the Day</h3>
+          <span id="pioneer-date-badge" class="text-[11px] bg-secondary-fixed text-on-secondary-fixed px-2.5 py-0.5 rounded-full font-bold">Updated Daily</span>
+        </div>
+        <p class="text-xs text-outline">Auto-refreshes daily with words from iconic tech leaders • Click below or use Refresh</p>
+      </div>
+    </div>
+    
+    <!-- Refresh Button -->
+    <div class="flex items-center gap-2">
+      <button id="btn-refresh-quote" onclick="refreshTechQuote()" class="px-3.5 py-1.5 bg-surface-container-high hover:bg-primary hover:text-white text-primary text-xs font-semibold rounded-lg transition-all flex items-center gap-1.5 shadow-sm border border-outline-variant/40 active:scale-95 group shrink-0" title="Click to refresh / cycle quote">
+        <span class="material-symbols-outlined text-[18px] text-secondary group-hover:rotate-180 transition-transform duration-500" id="quote-refresh-icon">refresh</span>
+        <span>Refresh Quote</span>
+      </button>
+    </div>
   </div>
-  <span class="text-xs text-outline">Rotates each day automatically • Select below to browse</span>
-</div>
 
-<!-- Toggle buttons for all 9 Computing Pioneers -->
-<div class="flex flex-wrap items-center gap-1.5 pt-2" id="pioneer-buttons-group">
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-primary text-on-primary font-medium transition-colors" id="pioneer-btn-turing" onclick="setPioneerQuote('turing')">Alan Turing</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-hopper" onclick="setPioneerQuote('hopper')">Grace Hopper</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-ritchie" onclick="setPioneerQuote('ritchie')">Dennis Ritchie</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-lovelace" onclick="setPioneerQuote('lovelace')">Ada Lovelace</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-linus" onclick="setPioneerQuote('linus')">Linus Torvalds</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-shannon" onclick="setPioneerQuote('shannon')">Claude Shannon</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-knuth" onclick="setPioneerQuote('knuth')">Donald Knuth</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-tim" onclick="setPioneerQuote('tim')">Tim Berners-Lee</button>
-  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-liskov" onclick="setPioneerQuote('liskov')">Barbara Liskov</button>
-</div>
+  <!-- Toggle buttons for Modern Tech Leaders (Elon Musk, Jeff Bezos, Jensen Huang, Steve Jobs, Bill Gates, Sam Altman, Satya Nadella, Sundar Pichai, Mark Zuckerberg, Linus Torvalds) -->
+  <div class="flex flex-wrap items-center gap-1.5" id="pioneer-buttons-group">
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-primary text-on-primary font-medium transition-all shadow-sm" id="pioneer-btn-musk" onclick="setTechVisionaryQuote('musk')">Elon Musk</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-bezos" onclick="setTechVisionaryQuote('bezos')">Jeff Bezos</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-huang" onclick="setTechVisionaryQuote('huang')">Jensen Huang</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-jobs" onclick="setTechVisionaryQuote('jobs')">Steve Jobs</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-gates" onclick="setTechVisionaryQuote('gates')">Bill Gates</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-altman" onclick="setTechVisionaryQuote('altman')">Sam Altman</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-nadella" onclick="setTechVisionaryQuote('nadella')">Satya Nadella</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-pichai" onclick="setTechVisionaryQuote('pichai')">Sundar Pichai</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-zuckerberg" onclick="setTechVisionaryQuote('zuckerberg')">Mark Zuckerberg</button>
+    <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-torvalds" onclick="setTechVisionaryQuote('torvalds')">Linus Torvalds</button>
+  </div>
 
-</div>
-
-<div class="mt-4 flex flex-col md:flex-row items-start md:items-center gap-6">
-
-<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 border border-outline-variant/40 text-primary">
-
-<span class="material-symbols-outlined text-[32px]">psychology</span>
-
-</div>
-
-<div class="space-y-1">
-
-<blockquote class="text-headline-sm font-headline-sm text-primary italic" id="pioneer-quote-text">
-
-                “We can only see a short distance ahead, but we can see plenty there that needs to be done.”
-
-              </blockquote>
-
-<p class="text-body-sm font-body-sm text-secondary font-semibold" id="pioneer-quote-author">
-
-                — Alan Turing, Father of Modern Computing &amp; Artificial Intelligence (1950)
-
-              </p>
-
-</div>
-
-</div>
-
+  <!-- The Displayed Quote Block -->
+  <div class="mt-2 flex flex-col md:flex-row items-start md:items-center gap-5 p-4 rounded-xl bg-surface-container-low/70 border border-outline-variant/30">
+    <div class="w-14 h-14 rounded-2xl bg-primary text-white flex items-center justify-center shrink-0 shadow-md border border-secondary/40">
+      <span class="material-symbols-outlined text-[28px] text-secondary" id="pioneer-quote-icon">rocket_launch</span>
+    </div>
+    <div class="space-y-1.5 flex-1">
+      <blockquote class="text-headline-sm font-headline-sm text-primary italic leading-snug" id="pioneer-quote-text">
+        “When something is important enough, you do it even if the odds are not in your favor. If you’re not failing, you’re not innovating enough.”
+      </blockquote>
+      <div class="flex flex-wrap items-center gap-2 pt-0.5">
+        <p class="text-body-sm font-body-sm text-secondary font-bold" id="pioneer-quote-author">
+          — Elon Musk, Founder &amp; CEO of SpaceX, Tesla, xAI &amp; Neuralink
+        </p>
+        <span id="pioneer-quote-company" class="text-[10px] uppercase font-bold px-2 py-0.5 bg-surface-container text-outline rounded">Tech Entrepreneur</span>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- Institutional Caliber & Departmental Metrics -->
@@ -7691,66 +7691,136 @@
 
     // --------------------------------------------------------------------------
 
-    var pioneerQuotes = {
-      'turing': {
-        quote: "“We can only see a short distance ahead, but we can see plenty there that needs to be done.”",
-        author: "— Alan Turing, Father of Modern Computing & Artificial Intelligence (1950)"
+    var techVisionaryQuotes = {
+      'musk': {
+        name: "Elon Musk",
+        company: "Tesla, SpaceX & xAI",
+        icon: "rocket_launch",
+        quote: "“When something is important enough, you do it even if the odds are not in your favor. If you’re not failing, you’re not innovating enough.”",
+        author: "— Elon Musk, Founder & CEO of SpaceX, Tesla, xAI & Neuralink"
       },
-      'hopper': {
-        quote: "“The most dangerous phrase in the language is, ‘We’ve always done it this way.’ Humans are allergic to change.”",
-        author: "— Rear Admiral Grace Hopper, Pioneer of Computer Programming & Compiler Inventor (1976)"
+      'bezos': {
+        name: "Jeff Bezos",
+        company: "Amazon & Blue Origin",
+        icon: "shopping_cart",
+        quote: "“If you double the number of experiments you do per year, you’re going to double your inventiveness. In the end, we are our choices. Build yourself a great story.”",
+        author: "— Jeff Bezos, Founder & Executive Chair, Amazon & Blue Origin"
       },
-      'ritchie': {
-        quote: "“UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity.”",
-        author: "— Dennis Ritchie, Creator of C Language & Co-Developer of Unix (1984)"
+      'huang': {
+        name: "Jensen Huang",
+        company: "NVIDIA",
+        icon: "memory",
+        quote: "“Software is eating the world, but AI is eating software. The computing industry is undergoing accelerated computing and generative AI transitions simultaneously.”",
+        author: "— Jensen Huang, Founder & CEO of NVIDIA (World Pioneer in GPU & AI Supercomputing)"
       },
-      'lovelace': {
-        quote: "“The Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.”",
-        author: "— Ada Lovelace, World's First Computer Programmer (1843)"
+      'jobs': {
+        name: "Steve Jobs",
+        company: "Apple & Pixar",
+        icon: "devices",
+        quote: "“The people who are crazy enough to think they can change the world are the ones who do. Stay hungry, stay foolish.”",
+        author: "— Steve Jobs, Co-Founder of Apple & Pixar Animation Studios"
       },
-      'linus': {
-        quote: "“Talk is cheap. Show me the code.”",
-        author: "— Linus Torvalds, Creator of the Linux Kernel and Git Version Control (2000)"
+      'gates': {
+        name: "Bill Gates",
+        company: "Microsoft",
+        icon: "terminal",
+        quote: "“We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten. Don’t let yourself be lulled into inaction.”",
+        author: "— Bill Gates, Co-Founder of Microsoft Corporation & Philanthropist"
       },
-      'shannon': {
-        quote: "“Information is the resolution of uncertainty. A mathematical theory of digital communication.”",
-        author: "— Claude Shannon, Father of Information Theory & Digital Circuit Design (1948)"
+      'altman': {
+        name: "Sam Altman",
+        company: "OpenAI",
+        icon: "smart_toy",
+        quote: "“The future belongs to those who build and deploy AI to empower humanity. Focus relentlessly on product quality and compound personal growth.”",
+        author: "— Sam Altman, CEO of OpenAI (Creators of ChatGPT & GPT-4o)"
       },
-      'knuth': {
-        quote: "“Premature optimization is the root of all evil in programming. Write clean, understandable code first.”",
-        author: "— Donald Knuth, Turing Award Laureate & Author of The Art of Computer Programming (1974)"
+      'nadella': {
+        name: "Satya Nadella",
+        company: "Microsoft",
+        icon: "cloud",
+        quote: "“Our industry does not respect tradition — it only respects innovation. Be a learn-it-all, not a know-it-all, and question what is possible every day.”",
+        author: "— Satya Nadella, Chairman & CEO of Microsoft"
       },
-      'tim': {
-        quote: "“The Web as I envisaged it, we have not seen it yet. The future is still so much bigger than the past.”",
-        author: "— Sir Tim Berners-Lee, Inventor of the World Wide Web & HTTP Architecture (1989)"
+      'pichai': {
+        name: "Sundar Pichai",
+        company: "Alphabet & Google",
+        icon: "search",
+        quote: "“Wear your failure as a badge of honor. It is important to follow your dreams and heart. Do something that excites you, because computing is reshaping every frontier of human endeavor.”",
+        author: "— Sundar Pichai, CEO of Alphabet & Google"
       },
-      'liskov': {
-        quote: "“Modularity based on abstraction is the only way to build software that is both complex and reliable.”",
-        author: "— Barbara Liskov, Turing Award Laureate & Object-Oriented Pioneer (2008)"
+      'zuckerberg': {
+        name: "Mark Zuckerberg",
+        company: "Meta",
+        icon: "hub",
+        quote: "“The biggest risk is not taking any risk. In a world that is changing really quickly, the only strategy that is guaranteed to fail is not taking risks.”",
+        author: "— Mark Zuckerberg, Founder & CEO of Meta"
+      },
+      'torvalds': {
+        name: "Linus Torvalds",
+        company: "Linux & Git",
+        icon: "code",
+        quote: "“Talk is cheap. Show me the code. Most good programmers do programming because it is fun to program and build things that millions use.”",
+        author: "— Linus Torvalds, Creator of the Linux Operating System Kernel & Git"
       }
     };
 
-    function setPioneerQuote(key) {
-      var q = pioneerQuotes[key];
+    var currentQuoteKey = 'musk';
+    var currentQuoteIndex = 0;
+
+    function setTechVisionaryQuote(key) {
+      var q = techVisionaryQuotes[key];
       if (!q) return;
+
+      currentQuoteKey = key;
+      var keys = Object.keys(techVisionaryQuotes);
+      currentQuoteIndex = keys.indexOf(key);
 
       var textEl = document.getElementById('pioneer-quote-text');
       var authEl = document.getElementById('pioneer-quote-author');
+      var iconEl = document.getElementById('pioneer-quote-icon');
+      var compEl = document.getElementById('pioneer-quote-company');
+
       if (textEl) textEl.textContent = q.quote;
       if (authEl) authEl.textContent = q.author;
+      if (iconEl && q.icon) iconEl.textContent = q.icon;
+      if (compEl && q.company) compEl.textContent = q.company;
 
-      var allKeys = Object.keys(pioneerQuotes);
-      allKeys.forEach(function(k) {
+      keys.forEach(function(k) {
         var btn = document.getElementById('pioneer-btn-' + k);
         if (btn) {
           if (k === key) {
-            btn.className = "pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-primary text-on-primary font-medium transition-colors shadow-sm";
+            btn.className = "pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-primary text-on-primary font-medium transition-all shadow-sm";
           } else {
-            btn.className = "pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors";
+            btn.className = "pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded-lg bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors";
           }
         }
       });
     }
+
+    function setPioneerQuote(key) {
+      setTechVisionaryQuote(key);
+    }
+
+    function refreshTechQuote() {
+      var keys = Object.keys(techVisionaryQuotes);
+      var icon = document.getElementById('quote-refresh-icon');
+      if (icon) {
+        icon.classList.add('rotate-180');
+        setTimeout(function() { icon.classList.remove('rotate-180'); }, 500);
+      }
+
+      currentQuoteIndex = (currentQuoteIndex + 1) % keys.length;
+      var nextKey = keys[currentQuoteIndex];
+      setTechVisionaryQuote(nextKey);
+      if (typeof showToast === 'function') {
+        showToast('Refreshed: Quote from ' + techVisionaryQuotes[nextKey].name);
+      }
+    }
+
+    window.techVisionaryQuotes = techVisionaryQuotes;
+    window.setTechVisionaryQuote = setTechVisionaryQuote;
+    window.setPioneerQuote = setPioneerQuote;
+    window.refreshTechQuote = refreshTechQuote;
 
 
 
@@ -10748,17 +10818,18 @@ function initDailyPioneerQuote() {
   var startOfYear = new Date(now.getFullYear(), 0, 0);
   var diff = now - startOfYear;
   var dayOfYear = Math.floor(diff / (1000 * 60 * 60 * 24));
-  var keys = ['turing', 'hopper', 'ritchie', 'lovelace', 'linus', 'shannon', 'knuth', 'tim', 'liskov'];
-  var todayKey = keys[dayOfYear % keys.length];
+  var keys = ['musk', 'bezos', 'huang', 'jobs', 'gates', 'altman', 'nadella', 'pichai', 'zuckerberg', 'torvalds'];
+  var todayIndex = dayOfYear % keys.length;
+  var todayKey = keys[todayIndex];
 
   var dateBadge = document.getElementById('pioneer-date-badge');
   if (dateBadge) {
     var options = { month: 'short', day: 'numeric', year: 'numeric' };
-    dateBadge.textContent = 'Daily Technical Legend • Today: ' + now.toLocaleDateString('en-US', options);
+    dateBadge.textContent = 'Daily Visionary • Today: ' + now.toLocaleDateString('en-US', options);
   }
 
-  if (typeof setPioneerQuote === 'function') {
-    setPioneerQuote(todayKey);
+  if (typeof setTechVisionaryQuote === 'function') {
+    setTechVisionaryQuote(todayKey);
   }
 }
 window.addEventListener('DOMContentLoaded', initDailyPioneerQuote);
