@@ -107,7 +107,7 @@ python -m http.server 5173
 ---
 
 ### Live Institutional Cloudflare Link
-- **Live URL:** `https://barbara-opportunities-forbes-there.trycloudflare.com`
+- **Live URL:** `https://seeks-catalogs-mix-outdoors.trycloudflare.com`
 
 ---
 *Autonomous Institution Affiliated to Anna University • Peelamedu, Coimbatore 641004*
