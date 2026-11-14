@@ -3786,7 +3786,7 @@
 
     // --------------------------------------------------------------------------
 
-        const facultyData = [
+        const facultyData = window.facultyData = [
   {
     "id": 1,
     "name": "Dr. KARPAGAM G R",
@@ -7617,6 +7617,9 @@
 
 
     function showView(viewId) {
+      if (viewId === 'dept-research' && typeof renderFacultyPubChart === 'function') {
+        setTimeout(function() { renderFacultyPubChart(); }, 50);
+      }
 
       if (!viewNames.includes(viewId)) viewId = 'home';
 
@@ -10828,6 +10831,338 @@ function filterHomeCluster(cluster, btn) {
   showToast(`Filtered cluster: ${cluster.toUpperCase()}`);
 }
 window.filterHomeCluster = filterHomeCluster;
+
+// ==============================================================================
+// 16. AI LIBRARY ASSISTANT & FACULTY PUBLICATION CHART ENGINE
+// ==============================================================================
+
+// --- A. AI Library Assistant (Text + Voice Interaction) ---
+var aiSpeechRecognition = null;
+var isAiListening = false;
+
+function initAiAssistantSpeech() {
+  var SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (SpeechRecognition) {
+    aiSpeechRecognition = new SpeechRecognition();
+    aiSpeechRecognition.continuous = false;
+    aiSpeechRecognition.interimResults = false;
+    aiSpeechRecognition.lang = 'en-US';
+
+    aiSpeechRecognition.onstart = function() {
+      isAiListening = true;
+      var statusBox = document.getElementById('ai-voice-status');
+      var micBtn = document.getElementById('ai-mic-btn');
+      var micIcon = document.getElementById('ai-mic-icon');
+      if (statusBox) statusBox.classList.remove('hidden');
+      if (micBtn) {
+        micBtn.className = 'p-2.5 rounded-xl border border-red-400 bg-red-50 text-red-600 transition-colors flex items-center justify-center shrink-0 shadow-sm animate-pulse';
+      }
+      if (micIcon) micIcon.textContent = 'settings_voice';
+    };
+
+    aiSpeechRecognition.onresult = function(event) {
+      var transcript = event.results[0][0].transcript;
+      var input = document.getElementById('ai-assistant-input');
+      if (input) {
+        input.value = transcript;
+      }
+      stopVoiceRecognition();
+      executeAiAssistantQuery();
+    };
+
+    aiSpeechRecognition.onerror = function(event) {
+      console.warn('Speech recognition notice:', event.error);
+      stopVoiceRecognition();
+      showToast('Voice input ended. You can also type your query.');
+    };
+
+    aiSpeechRecognition.onend = function() {
+      stopVoiceRecognition();
+    };
+  }
+}
+
+function toggleVoiceRecognition() {
+  if (!('SpeechRecognition' in window || 'webkitSpeechRecognition' in window)) {
+    showToast('Voice input is not supported in this browser. Please type your query in the search bar.');
+    return;
+  }
+  if (!aiSpeechRecognition) {
+    initAiAssistantSpeech();
+  }
+  if (isAiListening) {
+    stopVoiceRecognition();
+  } else {
+    try {
+      aiSpeechRecognition.start();
+    } catch(err) {
+      console.warn('Error starting speech recognition:', err);
+    }
+  }
+}
+
+function stopVoiceRecognition() {
+  isAiListening = false;
+  if (aiSpeechRecognition) {
+    try { aiSpeechRecognition.stop(); } catch(e) {}
+  }
+  var statusBox = document.getElementById('ai-voice-status');
+  var micBtn = document.getElementById('ai-mic-btn');
+  var micIcon = document.getElementById('ai-mic-icon');
+  if (statusBox) statusBox.classList.add('hidden');
+  if (micBtn) {
+    micBtn.className = 'p-2.5 rounded-xl border border-outline-variant/60 bg-white hover:bg-surface-container text-primary transition-colors flex items-center justify-center shrink-0 shadow-sm';
+  }
+  if (micIcon) micIcon.textContent = 'mic';
+}
+
+function setAiQueryChip(chipText) {
+  var input = document.getElementById('ai-assistant-input');
+  if (input) {
+    input.value = chipText;
+    executeAiAssistantQuery();
+  }
+}
+
+function clearAiAssistant() {
+  var input = document.getElementById('ai-assistant-input');
+  if (input) input.value = '';
+  var results = document.getElementById('ai-assistant-results');
+  if (results) {
+    results.innerHTML = `
+      <div class="p-4 rounded-xl bg-white border border-outline-variant/30 space-y-2">
+        <div class="flex items-center gap-2 text-primary font-bold text-sm">
+          <span class="material-symbols-outlined text-secondary text-[20px]">lightbulb</span>
+          <span>Welcome to the Student Digital Knowledge Assistant</span>
+        </div>
+        <p class="text-xs text-on-surface-variant leading-relaxed">
+          Ask about any course syllabus, laboratory manual, faculty research dossier, journal publication, or competitive examination gateway. Use either typed input or tap the microphone to speak your question.
+        </p>
+      </div>
+    `;
+  }
+}
+
+function executeAiAssistantQuery() {
+  var input = document.getElementById('ai-assistant-input');
+  var query = (input ? input.value : '').trim().toLowerCase();
+  var resultsContainer = document.getElementById('ai-assistant-results');
+  if (!resultsContainer) return;
+  if (!query) {
+    clearAiAssistant();
+    return;
+  }
+
+  var matches = [];
+
+  // 1. Search Faculty
+  var facList = (typeof facultyData !== 'undefined' && facultyData && facultyData.length > 0) ? facultyData : (typeof window.facultyData !== 'undefined' ? window.facultyData : []);
+  facList.forEach(function(f) {
+    var fName = (f.name || '').toLowerCase();
+    var fSpec = (f.specialization || (f.research_areas || []).join(' ')).toLowerCase();
+    var fDesig = (f.designation || '').toLowerCase();
+    if (fName.includes(query) || fSpec.includes(query) || (query.includes('roopak') && fName.includes('roopak')) || (query.includes('karpagam') && fName.includes('karpagam'))) {
+      matches.push({
+        type: 'Faculty Profile & Scholarly Flip-Book',
+        badge: f.designation,
+        badgeColor: 'bg-primary text-white',
+        title: f.name,
+        desc: 'Specialization: ' + (f.specialization || (f.research_areas || []).slice(0, 3).join(', ')) + '. AU-FIN: ' + (f.auFin || f.au_fin || 'Verified') + '. ' + (f.publications ? f.publications + ' Publications' : ''),
+        actionText: 'Open Digital Flip-Book',
+        actionFn: "closeModal('ai-assistant-modal'); selectFacultyAndShow(" + f.id + ");"
+      });
+    }
+  });
+
+  // 2. Search Open Resources & Competitive Exams
+  var resList = (typeof openResourcesData !== 'undefined') ? openResourcesData : [];
+  resList.forEach(function(r) {
+    var rName = (r.name || '').toLowerCase();
+    var rDesc = (r.desc || '').toLowerCase();
+    var rTags = (r.tags || []).join(' ').toLowerCase();
+    var isExamQuery = query.includes('gate') || query.includes('tancet') || query.includes('exam') || query.includes('net') || query.includes('leetcode') || query.includes('pyq') || query.includes('aptitude');
+    var isLabQuery = query.includes('lab') || query.includes('os') || query.includes('manual') || query.includes('practical') || query.includes('code');
+    var isCloudQuery = query.includes('cloud') || query.includes('20cs51') || query.includes('syllabus');
+
+    if (rName.includes(query) || rDesc.includes(query) || rTags.includes(query) || 
+        (isExamQuery && r.category === 'competitive') ||
+        (isLabQuery && (r.category === 'practical' || r.category === 'courses')) ||
+        (isCloudQuery && (r.name.includes('Swayam') || r.name.includes('Virtual')))) {
+      matches.push({
+        type: r.category === 'competitive' ? 'Competitive Exam Gateway' : 'Digital Learning Resource',
+        badge: r.badge,
+        badgeColor: r.category === 'competitive' ? 'bg-amber-100 text-amber-900 border border-amber-300' : 'bg-emerald-100 text-emerald-900',
+        title: r.name,
+        desc: r.desc,
+        actionText: 'Access Resource ↗',
+        actionFn: "window.open('" + r.url + "', '_blank')"
+      });
+    }
+  });
+
+  // 3. Fallback / Curated Answers for specific syllabus & lab manual queries
+  if (query.includes('os') || query.includes('operating system') || query.includes('lab manual')) {
+    matches.unshift({
+      type: 'Laboratory Course Material',
+      badge: 'Course Code: 20CS48',
+      badgeColor: 'bg-indigo-100 text-indigo-900',
+      title: 'Operating Systems Laboratory Manual (Autonomous Regulation 2024)',
+      desc: 'Complete laboratory manual featuring Linux System Calls (fork, exec), CPU Scheduling, Semaphores, Producer-Consumer, Pthread programming, and Page Replacement Algorithms.',
+      actionText: 'Download Lab Manual PDF',
+      actionFn: "showToast('Downloading 20CS48 OS Lab Manual PDF...'); setTimeout(function() { downloadRegulationsPDF(); }, 400);"
+    });
+  }
+
+  if (query.includes('cloud') || query.includes('20cs51') || query.includes('syllabus')) {
+    matches.unshift({
+      type: 'Autonomous Curriculum Syllabus',
+      badge: 'Regulation 2024 • Semester V',
+      badgeColor: 'bg-blue-100 text-blue-900',
+      title: '20CS51 Cloud Computing & Distributed Systems Syllabus',
+      desc: 'Five units covering Cloud Virtualization, OpenStack/KVM, AWS/GCP architectures, Serverless Computing, Container Orchestration with Kubernetes, and Cloud Security.',
+      actionText: 'View Autonomous Regulations',
+      actionFn: "downloadRegulationsPDF()"
+    });
+  }
+
+  if (matches.length === 0) {
+    resultsContainer.innerHTML = `
+      <div class="p-6 rounded-xl bg-white border border-outline-variant/30 text-center space-y-2">
+        <span class="material-symbols-outlined text-[36px] text-outline">search_off</span>
+        <h4 class="font-bold text-primary text-sm">No exact matches found for "${query}"</h4>
+        <p class="text-xs text-on-surface-variant max-w-md mx-auto">
+          Try broader keywords such as <strong>GATE</strong>, <strong>OS</strong>, <strong>Lab</strong>, <strong>Roopak</strong>, <strong>Karpagam</strong>, or <strong>Exams</strong>.
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  resultsContainer.innerHTML = `
+    <div class="text-xs font-semibold text-outline flex items-center justify-between pb-1">
+      <span>Found ${matches.length} matching resources for "${query}":</span>
+      <span class="text-emerald-700 font-bold">100% Open Access</span>
+    </div>
+    <div class="space-y-2.5">
+      ${matches.slice(0, 8).map(function(m) {
+        return `
+          <div class="p-3.5 rounded-xl bg-white border border-outline-variant/30 hover:border-secondary transition-colors shadow-sm space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded ${m.badgeColor}">${m.badge}</span>
+              <span class="text-[10px] text-outline uppercase font-semibold">${m.type}</span>
+            </div>
+            <h4 class="font-bold text-primary text-sm">${m.title}</h4>
+            <p class="text-xs text-on-surface-variant leading-relaxed">${m.desc}</p>
+            <div class="pt-1.5 flex justify-end">
+              <button onclick="${m.actionFn}" class="px-3 py-1 bg-primary text-white text-xs font-semibold rounded-lg hover:bg-primary-container transition-colors shadow-sm flex items-center gap-1">
+                <span>${m.actionText}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+window.toggleVoiceRecognition = toggleVoiceRecognition;
+window.stopVoiceRecognition = stopVoiceRecognition;
+window.setAiQueryChip = setAiQueryChip;
+window.clearAiAssistant = clearAiAssistant;
+window.executeAiAssistantQuery = executeAiAssistantQuery;
+
+// --- B. Faculty Publication Visualizing Chart Engine ---
+var currentPubChartCategory = 'all';
+
+function renderFacultyPubChart(category) {
+  category = category || currentPubChartCategory || 'all';
+  currentPubChartCategory = category;
+
+  var container = document.getElementById('faculty-pub-barchart-container');
+  if (!container) return;
+
+  var list = (typeof facultyData !== 'undefined' && facultyData && facultyData.length > 0) ? [...facultyData] : ((typeof window.facultyData !== 'undefined' && window.facultyData) ? [...window.facultyData] : []);
+  if (!list || list.length === 0) return;
+
+  // Filter by category
+  var filtered = list.filter(function(f) {
+    var cat = (f.category || '').toLowerCase();
+    var desig = (f.designation || '').toLowerCase();
+    if (category === 'prof') return cat === 'prof' || (desig.includes('professor') && !desig.includes('associate') && !desig.includes('assistant'));
+    if (category === 'assoc') return cat === 'assoc' || desig.includes('associate');
+    if (category === 'asst') return cat === 'asst' || desig.includes('assistant');
+    return true; // 'all'
+  });
+
+  // Sort by publication count descending
+  filtered.sort(function(a, b) {
+    var aCount = Number(a.publications || (a.metrics && a.metrics.publications_count) || 0);
+    var bCount = Number(b.publications || (b.metrics && b.metrics.publications_count) || 0);
+    return bCount - aCount;
+  });
+
+  // Max pubs for scaling bar width
+  var maxPubs = 150;
+
+  container.innerHTML = filtered.map(function(f) {
+    var pubCount = Number(f.publications || (f.metrics && f.metrics.publications_count) || 12);
+    var cites = Number(f.citations || (f.metrics && f.metrics.citations) || 50);
+    var widthPct = Math.min(100, Math.max(8, Math.round((pubCount / maxPubs) * 100)));
+    var isRoopak = (f.id === 27 || (f.name && f.name.includes('ROOPAK')));
+
+    return `
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between p-3 rounded-xl bg-surface-container-low hover:bg-surface-container border ${isRoopak ? 'border-secondary shadow-sm' : 'border-outline-variant/30'} transition-all gap-2 cursor-pointer group" onclick="selectFacultyAndShow(${f.id})">
+        <div class="sm:w-5/12 flex items-center gap-3">
+          <div class="w-8 h-8 rounded-lg bg-primary text-white flex items-center justify-center font-bold text-xs shrink-0">
+            ${f.id}
+          </div>
+          <div>
+            <div class="font-bold text-primary text-sm group-hover:text-secondary transition-colors flex items-center gap-1.5">
+              <span>${f.name}</span>
+              ${isRoopak ? '<span class="text-[10px] bg-secondary text-primary font-bold px-1.5 py-0.5 rounded">Project Advisor</span>' : ''}
+            </div>
+            <div class="text-[11px] text-on-surface-variant">${f.designation}</div>
+          </div>
+        </div>
+
+        <div class="sm:w-4/12 flex items-center gap-2">
+          <div class="w-full bg-surface-container-high rounded-full h-4 overflow-hidden border border-outline-variant/30">
+            <div class="h-full ${isRoopak ? 'bg-secondary' : 'bg-primary'} rounded-full transition-all duration-500 group-hover:opacity-90" style="width: ${widthPct}%"></div>
+          </div>
+          <span class="text-xs font-bold text-primary shrink-0 w-16 text-right">${pubCount} Pubs</span>
+        </div>
+
+        <div class="sm:w-3/12 flex items-center justify-end gap-3 shrink-0">
+          <span class="text-xs text-outline hidden md:inline">${cites} citations</span>
+          <button onclick="event.stopPropagation(); selectFacultyAndShow(${f.id});" class="text-xs px-2.5 py-1 bg-surface-container-high hover:bg-primary hover:text-white rounded-lg transition-colors font-semibold text-primary">
+            Dossier ↗
+          </button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function filterFacPubChart(category, btn) {
+  document.querySelectorAll('.fac-pub-filter-btn').forEach(function(b) {
+    b.className = 'fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors';
+  });
+  if (btn) {
+    btn.className = 'fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-primary text-on-primary transition-colors';
+  }
+  renderFacultyPubChart(category);
+}
+
+window.renderFacultyPubChart = renderFacultyPubChart;
+window.filterFacPubChart = filterFacPubChart;
+
+// Initialize publication chart on page ready
+window.addEventListener('DOMContentLoaded', function() {
+  setTimeout(function() {
+    renderFacultyPubChart('all');
+  }, 100);
+});
+
 </script>
 
 
