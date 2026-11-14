@@ -426,7 +426,7 @@
          oninput="handleGlobalSearchInput(event)" 
          onkeydown="handleGlobalSearchKeydown(event)" 
          onfocus="handleGlobalSearchFocus(event)" 
-         placeholder="Type letter (e.g. k, ka, ro)..." 
+         placeholder="Search faculty by name..." 
          type="text"/>
   <span class="material-symbols-outlined absolute left-2.5 top-2 text-[18px] text-outline pointer-events-none">search</span>
   <button id="global-search-clear-btn" type="button" class="hidden absolute right-2.5 top-2 text-outline hover:text-on-surface w-4 h-4 rounded-full items-center justify-center text-xs font-bold leading-none cursor-pointer transition-colors" onclick="clearGlobalSearch()" title="Clear search">✕</button>
@@ -1389,7 +1389,7 @@
          autocomplete="off"
          oninput="filterFacultyList()" 
          onkeyup="filterFacultyList()" 
-         placeholder="Search by letter (k, ka), name, research..." 
+         placeholder="Search faculty by name..." 
          type="text"/>
   <span class="material-symbols-outlined absolute left-2.5 top-2.5 text-[20px] text-outline pointer-events-none">search</span>
   <button id="faculty-search-clear-btn" type="button" class="hidden absolute right-2.5 top-2.5 text-outline hover:text-on-surface w-5 h-5 rounded-full items-center justify-center text-xs font-bold leading-none cursor-pointer transition-colors" onclick="clearFacultyDirectorySearch()" title="Clear search">✕</button>
@@ -11185,53 +11185,32 @@ window.addEventListener('DOMContentLoaded', function() {
 
 
 // ==============================================================================
-// ADVANCED DYNAMIC FACULTY AUTOCOMPLETE & PREFIX SEARCH ENGINE
+// ADVANCED DYNAMIC FACULTY AUTOCOMPLETE & PREFIX SEARCH ENGINE (100% DYNAMIC, NO CONFUSING SECOND-NAME LISTING)
 // ==============================================================================
 
-// Helper: Tokenize faculty name without honorifics
-function cleanNameTokens(name) {
-  if (!name) return { cleaned: '', tokens: [] };
-  const cleaned = name.replace(/^(dr\.|mr\.|ms\.|mrs\.|prof\.)\s*/i, '').trim();
-  const tokens = cleaned.split(/[\s.]+/).filter(Boolean).map(t => t.toLowerCase());
-  return { cleaned, tokens };
+// Helper: Strip title honorifics to get primary faculty name
+function getPrimaryFacultyName(name) {
+  if (!name) return '';
+  return name.replace(/^(dr\.|mr\.|ms\.|mrs\.|prof\.)\s*/i, '').trim();
 }
 
-// Helper: Match letter(s) and tokens
-// Tier 1: First/Primary name starts with q
-// Tier 2: Second name / initials / subsequent token starts with q
-// Tier 3: Substring match anywhere in name or research thrust
+// Helper: Pure dynamic first-name prefix search across facultyData (A-Z)
 function searchFacultyByLetterOrToken(query) {
   const q = (query || '').trim().toLowerCase();
   if (!q) return [];
 
-  const tier1 = [];
-  const tier2 = [];
-  const tier3 = [];
-
   const data = (typeof facultyData !== 'undefined' && facultyData.length) ? facultyData : [];
+  const matches = [];
 
   for (const f of data) {
-    const { cleaned, tokens } = cleanNameTokens(f.name);
-    if (!tokens.length) continue;
-
-    const firstToken = tokens[0] || '';
-    const otherTokens = tokens.slice(1);
-
-    if (firstToken.startsWith(q)) {
-      tier1.push({ faculty: f, matchType: 'first_name', matchToken: firstToken, score: 1 });
-    } else if (otherTokens.some(t => t.startsWith(q))) {
-      const matchedToken = otherTokens.find(t => t.startsWith(q));
-      tier2.push({ faculty: f, matchType: 'second_name', matchToken: matchedToken, score: 2 });
-    } else if (q.length >= 2 && (cleaned.toLowerCase().includes(q) || f.name.toLowerCase().includes(q))) {
-      tier3.push({ faculty: f, matchType: 'name_contains', matchToken: q, score: 3 });
-    } else if (q.length >= 3 && f.specialization && f.specialization.toLowerCase().includes(q)) {
-      tier3.push({ faculty: f, matchType: 'specialization', matchToken: q, score: 4 });
-    } else if (q.length >= 3 && f.aicteId && f.aicteId.toLowerCase().includes(q)) {
-      tier3.push({ faculty: f, matchType: 'aicte', matchToken: q, score: 5 });
+    const primaryName = getPrimaryFacultyName(f.name);
+    // Dynamic matching: faculty name STARTS with the typed letter(s)
+    if (primaryName.toLowerCase().startsWith(q)) {
+      matches.push({ faculty: f });
     }
   }
 
-  return [...tier1, ...tier2, ...tier3];
+  return matches;
 }
 
 // Helper: Highlight matching prefix in faculty name
@@ -11239,12 +11218,18 @@ function highlightMatchInName(name, query) {
   if (!query || !query.trim()) return name;
   const q = query.trim();
   const escaped = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const wordRegex = new RegExp(`\\b(${escaped})`, 'i');
-  if (wordRegex.test(name)) {
-    return name.replace(wordRegex, '<span class="bg-amber-200 text-slate-950 font-extrabold px-1 py-0.5 rounded shadow-xs">$1</span>');
+  
+  const titlePattern = new RegExp('^((?:dr\\.|mr\\.|ms\\.|mrs\\.|prof\\.)\\s*)(' + escaped + ')', 'i');
+  if (titlePattern.test(name)) {
+    return name.replace(titlePattern, '$1<span class="bg-amber-200 text-slate-950 font-extrabold px-1 py-0.5 rounded shadow-xs">$2</span>');
   }
-  const anyRegex = new RegExp(`(${escaped})`, 'i');
-  return name.replace(anyRegex, '<span class="bg-amber-200 text-slate-950 font-extrabold px-1 py-0.5 rounded shadow-xs">$1</span>');
+  
+  const startPattern = new RegExp('^(' + escaped + ')', 'i');
+  if (startPattern.test(name)) {
+    return name.replace(startPattern, '<span class="bg-amber-200 text-slate-950 font-extrabold px-1 py-0.5 rounded shadow-xs">$1</span>');
+  }
+  
+  return name;
 }
 
 var activeGlobalSearchIndex = -1;
@@ -11316,8 +11301,8 @@ function renderGlobalSearchDropdown(query) {
     dropdown.innerHTML = `
       <div class="p-6 text-center bg-surface-container-lowest">
         <span class="material-symbols-outlined text-[40px] text-outline/50">person_off</span>
-        <p class="text-title-sm font-title-sm text-primary font-semibold mt-1">No faculty found starting with "${trimmed}"</p>
-        <p class="text-body-sm font-body-sm text-outline mt-0.5">Try searching by initial (e.g. 'k', 'r', 's', 'j') or by full surname</p>
+        <p class="text-title-sm font-title-sm text-primary font-semibold mt-1">No faculty starting with "${trimmed}"</p>
+        <p class="text-body-sm font-body-sm text-outline mt-0.5">Type any initial (e.g. k, r, s, a, j) to view matching faculty</p>
         <button type="button" onclick="openDirectoryWithSearch('')" class="mt-3 px-3.5 py-1.5 bg-surface-container-high hover:bg-surface-container-highest text-primary text-label-sm font-label-sm font-semibold rounded-lg transition-colors border border-outline-variant/60">
           Browse All 35 Faculty Members →
         </button>
@@ -11330,15 +11315,6 @@ function renderGlobalSearchDropdown(query) {
     const f = item.faculty;
     const highlightedName = highlightMatchInName(f.name, trimmed);
     const initials = (f.name.replace(/^(dr\.|mr\.|ms\.|mrs\.|prof\.)\s*/i, '').trim().slice(0, 2)).toUpperCase();
-    
-    let badgeText = '';
-    if (item.matchType === 'first_name') {
-      badgeText = `<span class="px-1.5 py-0.5 bg-blue-50 text-[#1B3685] border border-blue-200 text-[10px] font-semibold rounded">Name: "${trimmed.toUpperCase()}"</span>`;
-    } else if (item.matchType === 'second_name') {
-      badgeText = `<span class="px-1.5 py-0.5 bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-semibold rounded">Second Name: "${trimmed.toUpperCase()}"</span>`;
-    } else {
-      badgeText = `<span class="px-1.5 py-0.5 bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-semibold rounded">Keyword</span>`;
-    }
 
     return `
       <div class="global-search-item px-3.5 py-2.5 hover:bg-surface-container-low cursor-pointer transition-colors flex items-center gap-3 group text-left"
@@ -11353,16 +11329,15 @@ function renderGlobalSearchDropdown(query) {
           <div class="flex items-center gap-1.5 flex-wrap">
             <h4 class="text-body-sm font-body-sm font-bold text-primary group-hover:text-secondary transition-colors truncate leading-tight">${highlightedName}</h4>
             ${f.isHod ? '<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold rounded">HOD (i/c)</span>' : ''}
-            ${badgeText}
           </div>
           <p class="text-[12px] text-on-surface-variant truncate mt-0.5 font-medium">${f.designation}</p>
           <p class="text-[11px] text-outline truncate mt-0.5"><span class="font-medium text-on-surface-variant">Thrust:</span> ${f.specialization || 'Computer Science'}</p>
         </div>
         <div class="flex items-center gap-1 shrink-0" onclick="event.stopPropagation()">
-          <button type="button" onclick="selectAndShowProfile(${f.id}); closeGlobalSearchDropdown();" class="px-2 py-1 bg-primary hover:bg-primary-container text-on-primary text-[11px] font-semibold rounded transition-colors shadow-xs" title="Open Full Profile">
+          <button type="button" onclick="selectAndShowProfile(${f.id}); closeGlobalSearchDropdown();" class="px-2.5 py-1 bg-primary hover:bg-primary-container text-on-primary text-[11px] font-semibold rounded transition-colors shadow-xs" title="Open Full Profile">
             Profile →
           </button>
-          <button type="button" onclick="selectAndShowDossier(${f.id}); closeGlobalSearchDropdown();" class="px-2 py-1 border border-outline-variant hover:bg-surface-container text-primary text-[11px] font-semibold rounded transition-colors" title="Open Research Dossier">
+          <button type="button" onclick="selectAndShowDossier(${f.id}); closeGlobalSearchDropdown();" class="px-2.5 py-1 border border-outline-variant hover:bg-surface-container text-primary text-[11px] font-semibold rounded transition-colors" title="Open Research Dossier">
             Dossier
           </button>
         </div>
@@ -11373,7 +11348,7 @@ function renderGlobalSearchDropdown(query) {
   dropdown.innerHTML = `
     <div class="bg-surface-container-low px-3.5 py-2 border-b border-outline-variant/30 flex items-center justify-between">
       <span class="text-label-sm font-label-sm font-bold text-primary uppercase tracking-wider flex items-center gap-1.5">
-        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
         Matching Faculty (${total})
       </span>
       <span class="text-[10px] text-outline font-mono hidden sm:inline">↑↓ navigate • ↵ select • esc</span>
@@ -11383,7 +11358,7 @@ function renderGlobalSearchDropdown(query) {
     </div>
     <div class="bg-surface-container-low px-3.5 py-2 border-t border-outline-variant/30 flex items-center justify-between text-xs">
       <button type="button" onclick="openDirectoryWithSearch('${trimmed.replace(/'/g, "\\'")}')" class="text-primary font-bold hover:text-secondary transition-colors flex items-center gap-1 text-label-sm font-label-sm">
-        View All ${total} Faculty in Directory →
+        View All ${total} in Directory →
       </button>
       <span class="text-[11px] text-outline font-medium">Anna University Recognized</span>
     </div>
@@ -11463,7 +11438,7 @@ document.addEventListener('click', function(e) {
   }
 });
 
-// Upgraded Directory Search Filter with smart prefix-first ranking
+// Upgraded Directory Search Filter with pure dynamic name prefix matching
 function filterFacultyList() {
   const input = document.getElementById('faculty-search-input');
   const query = (input ? input.value : '').trim();
@@ -11489,39 +11464,15 @@ function filterFacultyList() {
       return matchCategory && matchResArea;
     });
   } else {
-    // Smart tiered matching
-    const matched = [];
-    facultyData.forEach(f => {
+    // Pure dynamic prefix matching: faculty name starts with query
+    filteredFacultyList = facultyData.filter(f => {
       const matchCategory = currentFacultyFilter === 'all' || f.category === currentFacultyFilter;
       const matchResArea = resFilter === 'all' || (f.specialization && f.specialization.toLowerCase().includes(resFilter));
-      if (!matchCategory || !matchResArea) return;
+      if (!matchCategory || !matchResArea) return false;
 
-      const { cleaned, tokens } = cleanNameTokens(f.name);
-      const firstToken = tokens[0] || '';
-      const otherTokens = tokens.slice(1);
-
-      let score = 999;
-      if (firstToken.startsWith(qLower)) {
-        score = 1; // Tier 1: First Name starts with query
-      } else if (otherTokens.some(t => t.startsWith(qLower))) {
-        score = 2; // Tier 2: Second name / initial starts with query
-      } else if (qLower.length >= 2 && (cleaned.toLowerCase().includes(qLower) || f.name.toLowerCase().includes(qLower))) {
-        score = 3; // Tier 3: Name substring
-      } else if (qLower.length >= 3 && f.specialization && f.specialization.toLowerCase().includes(qLower)) {
-        score = 4; // Tier 4: Specialization
-      } else if (qLower.length >= 3 && f.aicteId && f.aicteId.toLowerCase().includes(qLower)) {
-        score = 5;
-      } else if (qLower.length >= 3 && f.auFin && String(f.auFin).toLowerCase().includes(qLower)) {
-        score = 6;
-      }
-
-      if (score < 999) {
-        matched.push({ faculty: f, score });
-      }
+      const primaryName = getPrimaryFacultyName(f.name);
+      return primaryName.toLowerCase().startsWith(qLower);
     });
-
-    matched.sort((a, b) => a.score - b.score);
-    filteredFacultyList = matched.map(m => m.faculty);
   }
 
   currentFacultyPage = 1;
@@ -11552,7 +11503,7 @@ window.selectFacultyFromGlobalSearch = selectFacultyFromGlobalSearch;
 window.openDirectoryWithSearch = openDirectoryWithSearch;
 window.searchFacultyByLetterOrToken = searchFacultyByLetterOrToken;
 window.highlightMatchInName = highlightMatchInName;
-window.cleanNameTokens = cleanNameTokens;
+window.getPrimaryFacultyName = getPrimaryFacultyName;
 window.filterFacultyList = filterFacultyList;
 window.clearFacultyDirectorySearch = clearFacultyDirectorySearch;
 
