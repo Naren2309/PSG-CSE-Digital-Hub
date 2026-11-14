@@ -449,13 +449,17 @@
 
         </button>
 
-<button id="top-portal-login-btn" class="bg-primary text-on-primary px-4 py-1.5 rounded-lg text-label-md font-label-md font-medium hover:bg-primary-container transition-colors duration-150 shadow-sm flex items-center gap-1.5 border-b-2 border-secondary" onclick="openModal('portal-login-modal')">
+<!-- Competitive Exams Gateway Link -->
+<button class="hidden lg:flex items-center gap-1.5 px-3 py-1.5 border border-outline-variant/70 rounded-lg text-primary text-label-md font-label-md hover:bg-surface-container-low transition-colors duration-150" onclick="showView('open-resources'); setOpenResCategory('competitive')">
+  <span class="material-symbols-outlined text-[18px]">school</span>
+  <span>Competitive Exams</span>
+</button>
 
-<span class="material-symbols-outlined text-[18px]">lock</span>
-
-          Portal Login
-
-        </button>
+<!-- AI Library Assistant Button -->
+<button id="top-ai-assistant-btn" class="bg-primary text-on-primary px-3.5 py-1.5 rounded-lg text-label-md font-label-md font-medium hover:bg-primary-container transition-colors duration-150 shadow-sm flex items-center gap-1.5 border-b-2 border-secondary" onclick="openModal('ai-assistant-modal')">
+  <span class="material-symbols-outlined text-[18px]">smart_toy</span>
+  <span>AI Assistant</span>
+</button>
 
 </div>
 
@@ -868,24 +872,26 @@
 
 <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pb-4 border-b border-outline-variant/30">
 
-<div class="flex items-center gap-2 text-secondary text-title-md font-title-md font-semibold">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+  <div class="flex items-center gap-2 text-secondary text-title-md font-title-md font-semibold">
+    <span class="material-symbols-outlined text-secondary">format_quote</span>
+    <span>Daily Technical Legend</span>
+    <span id="pioneer-date-badge" class="text-xs bg-secondary-fixed text-on-secondary-fixed px-2.5 py-0.5 rounded-full font-bold ml-2">Updated Daily</span>
+  </div>
+  <span class="text-xs text-outline">Rotates each day automatically • Select below to browse</span>
+</div>
 
-<span class="material-symbols-outlined">format_quote</span>
-
-              Thought of the Day • Computing Pioneer
-
-            </div>
-
-<!-- Toggle buttons for pioneers -->
-
-<div class="flex items-center gap-2">
-
-<button class="px-3 py-1 text-label-sm font-label-sm rounded bg-primary text-on-primary font-medium" id="pioneer-btn-turing" onclick="setPioneerQuote('turing')">Alan Turing</button>
-
-<button class="px-3 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high" id="pioneer-btn-hopper" onclick="setPioneerQuote('hopper')">Grace Hopper</button>
-
-<button class="px-3 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high" id="pioneer-btn-ritchie" onclick="setPioneerQuote('ritchie')">Dennis Ritchie</button>
-
+<!-- Toggle buttons for all 9 Computing Pioneers -->
+<div class="flex flex-wrap items-center gap-1.5 pt-2" id="pioneer-buttons-group">
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-primary text-on-primary font-medium transition-colors" id="pioneer-btn-turing" onclick="setPioneerQuote('turing')">Alan Turing</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-hopper" onclick="setPioneerQuote('hopper')">Grace Hopper</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-ritchie" onclick="setPioneerQuote('ritchie')">Dennis Ritchie</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-lovelace" onclick="setPioneerQuote('lovelace')">Ada Lovelace</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-linus" onclick="setPioneerQuote('linus')">Linus Torvalds</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-shannon" onclick="setPioneerQuote('shannon')">Claude Shannon</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-knuth" onclick="setPioneerQuote('knuth')">Donald Knuth</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-tim" onclick="setPioneerQuote('tim')">Tim Berners-Lee</button>
+  <button class="pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors" id="pioneer-btn-liskov" onclick="setPioneerQuote('liskov')">Barbara Liskov</button>
 </div>
 
 </div>
@@ -2789,6 +2795,38 @@
 
 </div>
 
+<!-- ========================================================================= -->
+<!-- FACULTY PUBLICATION VISUALIZING CHART MODULE (Requirement 5.3 & 5.5) -->
+<!-- ========================================================================= -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/40 shadow-sm space-y-5" id="faculty-publication-chart-section">
+  <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-outline-variant/30 pb-4">
+    <div>
+      <div class="inline-flex items-center gap-2 text-label-sm font-label-sm text-secondary font-semibold uppercase tracking-wider">
+        <span class="material-symbols-outlined text-[18px]">bar_chart</span>
+        Faculty Scholarly Output Visualizer
+      </div>
+      <h3 class="text-headline-sm font-headline-sm text-primary mt-1">Faculty-Wise Publication Distribution</h3>
+      <p class="text-body-sm font-body-sm text-on-surface-variant">Interactive comparative publication counts &amp; citations across all 35 department faculty members. Click any faculty bar to inspect their complete research flip-book and dossier.</p>
+    </div>
+    <div class="flex flex-wrap items-center gap-2">
+      <button onclick="filterFacPubChart('all', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-primary text-on-primary transition-colors">All Faculty (35)</button>
+      <button onclick="filterFacPubChart('prof', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">Professors (4)</button>
+      <button onclick="filterFacPubChart('assoc', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">Assoc. Prof (5)</button>
+      <button onclick="filterFacPubChart('asst', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">Asst. Prof (26)</button>
+    </div>
+  </div>
+
+  <!-- The Interactive Responsive Bar Chart Container -->
+  <div id="faculty-pub-barchart-container" class="space-y-2.5 max-h-[520px] overflow-y-auto pr-2 overscroll-contain">
+    <!-- Populated dynamically by renderFacultyPubChart() -->
+  </div>
+  <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between text-xs text-outline pt-2 border-t border-outline-variant/20 gap-2">
+    <span>Indexed peer-reviewed publications (IEEE, ACM, Springer, Elsevier, Scopus)</span>
+    <span class="text-secondary font-semibold">Tip: Click on any faculty member row to open their full interactive profile</span>
+  </div>
+</div>
+
+
 <!-- Faculty-Wise Research Contribution Comparison Table -->
 
 <div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/40 shadow-sm space-y-4">
@@ -3634,6 +3672,7 @@
 <button class="px-3.5 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface-variant hover:bg-surface-container-high" id="res-cat-courses" onclick="setOpenResCategory('courses')">Online Courses (4)</button>
 
 <button class="px-3.5 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface-variant hover:bg-surface-container-high" id="res-cat-practical" onclick="setOpenResCategory('practical')">Practical &amp; Code (4)</button>
+<button class="px-3.5 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface-variant hover:bg-surface-container-high" id="res-cat-competitive" onclick="setOpenResCategory('competitive')">Competitive Exams &amp; Higher Studies (6)</button>
 
 </div>
 
@@ -7490,9 +7529,60 @@
 
         tags: ["Hands-On Coding", "Web & Data", "Certificates"]
 
-      }
+      },
 
-    ];
+      
+
+          // Competitive Exams & Higher Studies (6)
+      {
+        name: "GATE CS / IT Official Portal & Examination Matrix",
+        category: "competitive",
+        badge: "IISc / IIT GATE Committee",
+        desc: "Official syllabus breakdown, examination structure, subject-wise weightage (DSA, OS, DBMS, TOC, Networks, Maths), and application portal for M.Tech admissions and PSU recruitment.",
+        url: "https://gate2025.iitr.ac.in",
+        tags: ["GATE CS", "PSU Jobs", "IISc/IIT", "Syllabus"]
+      },
+      {
+        name: "GATE Computer Science 15-Year Solved Papers & Keys",
+        category: "competitive",
+        badge: "Official Question Papers & Answer Keys",
+        desc: "Comprehensive authentic repository of previous 15-year GATE CS question papers with official answer keys and step-by-step verified solutions.",
+        url: "https://gate.iitkgp.ac.in",
+        tags: ["PYQs", "Answer Keys", "GATE Solutions", "Mock Practice"]
+      },
+      {
+        name: "NPTEL & SWAYAM GATE Preparation Portal",
+        category: "competitive",
+        badge: "Ministry of Education (Govt. of India)",
+        desc: "Specialized video lectures curated by IIT Madras and IISc professors covering every GATE CS syllabus unit, practice assignments, and weekly live doubt-clearing sessions.",
+        url: "https://swayam.gov.in",
+        tags: ["NPTEL", "IIT Lectures", "Video Courses", "Free Access"]
+      },
+      {
+        name: "TANCET & Anna University CEETA-PG Gateway",
+        category: "competitive",
+        badge: "Anna University, Chennai",
+        desc: "Official portal for Tamil Nadu Common Entrance Test (TANCET) & CEETA-PG for postgraduate engineering admissions (M.E./M.Tech) in PSG Tech and Tamil Nadu autonomous colleges.",
+        url: "https://tancet.annauniv.edu",
+        tags: ["TANCET", "CEETA-PG", "M.E. CSE", "Anna Univ"]
+      },
+      {
+        name: "UGC-NET / CSIR JRF Computer Science (Code 87)",
+        category: "competitive",
+        badge: "National Testing Agency (NTA)",
+        desc: "Official guidelines, syllabus for Paper 1 (Teaching/Research Aptitude) and Paper 2 (CS & Applications), previous papers, and qualifying cutoff archives for Assistant Professorship and JRF.",
+        url: "https://ugcnet.nta.ac.in",
+        tags: ["UGC-NET", "JRF", "Ph.D. Eligibility", "Code 87"]
+      },
+      {
+        name: "LeetCode & CodeChef Competitive Programming & Placement Track",
+        category: "competitive",
+        badge: "Industry Technical Interview Prep",
+        desc: "Curated algorithmic problem-solving tracks (Blind 75, NeetCode 150, CodeChef PSG Tech Chapter) for mastering Data Structures, Algorithms, and top-tier product company campus placements.",
+        url: "https://leetcode.com",
+        tags: ["LeetCode", "Coding Interviews", "Algorithms", "Placements"]
+      },
+];
 
 
 
@@ -7617,70 +7707,65 @@
 
     // --------------------------------------------------------------------------
 
-    const pioneerQuotes = {
-
+    var pioneerQuotes = {
       'turing': {
-
         quote: "“We can only see a short distance ahead, but we can see plenty there that needs to be done.”",
-
         author: "— Alan Turing, Father of Modern Computing & Artificial Intelligence (1950)"
-
       },
-
       'hopper': {
-
-        quote: "“The most dangerous phrase in the language is, ‘We’ve always done it this way.’”",
-
-        author: "— Rear Admiral Grace Hopper, Pioneer of Computer Programming & COBOL (1976)"
-
+        quote: "“The most dangerous phrase in the language is, ‘We’ve always done it this way.’ Humans are allergic to change.”",
+        author: "— Rear Admiral Grace Hopper, Pioneer of Computer Programming & Compiler Inventor (1976)"
       },
-
       'ritchie': {
-
         quote: "“UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity.”",
-
         author: "— Dennis Ritchie, Creator of C Language & Co-Developer of Unix (1984)"
-
+      },
+      'lovelace': {
+        quote: "“The Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.”",
+        author: "— Ada Lovelace, World's First Computer Programmer (1843)"
+      },
+      'linus': {
+        quote: "“Talk is cheap. Show me the code.”",
+        author: "— Linus Torvalds, Creator of the Linux Kernel and Git Version Control (2000)"
+      },
+      'shannon': {
+        quote: "“Information is the resolution of uncertainty. A mathematical theory of digital communication.”",
+        author: "— Claude Shannon, Father of Information Theory & Digital Circuit Design (1948)"
+      },
+      'knuth': {
+        quote: "“Premature optimization is the root of all evil in programming. Write clean, understandable code first.”",
+        author: "— Donald Knuth, Turing Award Laureate & Author of The Art of Computer Programming (1974)"
+      },
+      'tim': {
+        quote: "“The Web as I envisaged it, we have not seen it yet. The future is still so much bigger than the past.”",
+        author: "— Sir Tim Berners-Lee, Inventor of the World Wide Web & HTTP Architecture (1989)"
+      },
+      'liskov': {
+        quote: "“Modularity based on abstraction is the only way to build software that is both complex and reliable.”",
+        author: "— Barbara Liskov, Turing Award Laureate & Object-Oriented Pioneer (2008)"
       }
-
     };
 
-
-
     function setPioneerQuote(key) {
-
-      const q = pioneerQuotes[key];
-
+      var q = pioneerQuotes[key];
       if (!q) return;
 
+      var textEl = document.getElementById('pioneer-quote-text');
+      var authEl = document.getElementById('pioneer-quote-author');
+      if (textEl) textEl.textContent = q.quote;
+      if (authEl) authEl.textContent = q.author;
 
-
-      document.getElementById('pioneer-quote-text').textContent = q.quote;
-
-      document.getElementById('pioneer-quote-author').textContent = q.author;
-
-
-
-      ['turing', 'hopper', 'ritchie'].forEach(k => {
-
-        const btn = document.getElementById(`pioneer-btn-${k}`);
-
+      var allKeys = Object.keys(pioneerQuotes);
+      allKeys.forEach(function(k) {
+        var btn = document.getElementById('pioneer-btn-' + k);
         if (btn) {
-
           if (k === key) {
-
-            btn.className = "px-3 py-1 text-label-sm font-label-sm rounded bg-primary text-on-primary font-medium";
-
+            btn.className = "pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-primary text-on-primary font-medium transition-colors shadow-sm";
           } else {
-
-            btn.className = "px-3 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high";
-
+            btn.className = "pioneer-toggle-btn px-2.5 py-1 text-label-sm font-label-sm rounded bg-surface-container text-on-surface font-medium hover:bg-surface-container-high transition-colors";
           }
-
         }
-
       });
-
     }
 
 
@@ -8142,7 +8227,7 @@
 
       currentOpenResCategory = cat;
 
-      ['all', 'indian', 'papers', 'courses', 'practical'].forEach(c => {
+      ['all', 'indian', 'papers', 'courses', 'practical', 'competitive'].forEach(c => {
 
         const tab = document.getElementById(`res-cat-${c}`);
 
@@ -8724,86 +8809,89 @@ function renderFlipBookPage() {
   </div>
 </div>
 
-<!-- 5. Institutional Portal Login Modal -->
-<div id="portal-login-modal" role="dialog" aria-modal="true" aria-label="PSG Tech Institutional Portal" class="fixed inset-0 z-[9999] bg-slate-950/80 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto overscroll-contain" style="display: none;" onclick="if(event.target===this)closeModal('portal-login-modal')">
-  <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden border border-slate-200 animate-in fade-in zoom-in-95 duration-150">
+<!-- 5. AI Library Assistant Modal (Voice & Text Interaction) -->
+<div id="ai-assistant-modal" role="dialog" aria-modal="true" aria-label="PSG Tech CSE AI Library Assistant" class="fixed inset-0 z-[9999] bg-slate-950/80 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto overscroll-contain" style="display: none;" onclick="if(event.target===this)closeModal('ai-assistant-modal')">
+  <div class="bg-white rounded-2xl shadow-2xl w-full max-w-2xl overflow-hidden border border-slate-200 animate-in fade-in zoom-in-95 duration-150 flex flex-col max-h-[90vh]">
+    <!-- Modal Header -->
     <div class="px-6 py-4 bg-primary text-white flex items-center justify-between">
-      <div class="flex items-center gap-2">
-        <span class="material-symbols-outlined text-secondary">lock</span>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center text-primary font-bold shadow">
+          <span class="material-symbols-outlined text-2xl">smart_toy</span>
+        </div>
         <div>
-          <h3 class="font-bold text-sm text-white">PSG Tech Institutional Portal</h3>
-          <p class="text-[10px] text-slate-300">Scholar & Faculty Access (Prototype Review Session)</p>
+          <h3 class="font-bold text-title-md leading-tight text-white flex items-center gap-2">
+            PSG Tech CSE AI Library Assistant
+            <span class="text-[11px] font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 px-2 py-0.5 rounded-full">Voice &amp; Text</span>
+          </h3>
+          <p class="text-xs text-slate-300">Intelligent discovery for courses, lab manuals, faculty publications, and competitive exams</p>
         </div>
       </div>
-      <button onclick="closeModal('portal-login-modal')" class="text-slate-400 hover:text-white p-1 rounded-lg hover:bg-white/10 transition-colors" aria-label="Close dialog">✕</button>
+      <button onclick="closeModal('ai-assistant-modal')" class="text-slate-400 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition-colors" aria-label="Close dialog">✕</button>
     </div>
 
-    <!-- Login Form View -->
-    <div id="portal-login-form" class="p-6 space-y-4">
-      <div class="p-2.5 bg-blue-50 border border-blue-200 rounded-xl text-blue-900 text-[11px] leading-relaxed">
-        <strong>Review Session Mode:</strong> Click a quick credential below for instant one-click testing:
-        <div class="flex gap-2 mt-2">
-          <button type="button" onclick="quickFillLogin('student')" class="flex-1 py-1 px-2 bg-white border border-blue-300 rounded text-[10px] font-bold text-primary hover:bg-blue-100 transition-colors">
-            Student: 23CS101
-          </button>
-          <button type="button" onclick="quickFillLogin('faculty')" class="flex-1 py-1 px-2 bg-white border border-blue-300 rounded text-[10px] font-bold text-primary hover:bg-blue-100 transition-colors">
-            Faculty: FAC-CSE-2657
-          </button>
+    <!-- Modal Body -->
+    <div class="p-6 space-y-4 overflow-y-auto flex-1 bg-surface-container-lowest">
+      <!-- Voice Status Banner -->
+      <div id="ai-voice-status" class="hidden p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 animate-ping"></span>
+          <span id="ai-voice-status-text" class="font-medium">Listening... Speak your query clearly</span>
         </div>
-      </div>
-      
-      <!-- Interactive Tabs -->
-      <div class="flex border-b border-slate-200 text-xs font-semibold">
-        <button id="tab-btn-student" onclick="setLoginTab('student')" class="py-2 px-4 border-b-2 border-primary text-primary transition-all">Student Login</button>
-        <button id="tab-btn-faculty" onclick="setLoginTab('faculty')" class="py-2 px-4 text-slate-500 hover:text-slate-900 transition-all">Faculty SSO</button>
+        <button onclick="stopVoiceRecognition()" class="text-xs text-red-600 font-bold hover:underline">Cancel Mic</button>
       </div>
 
-      <div class="space-y-3 pt-1">
-        <div id="portal-login-error" class="hidden p-2.5 bg-red-50 border border-red-200 text-red-700 text-xs rounded-lg font-medium"></div>
-        <div>
-          <label id="portal-label-id" class="block text-[11px] font-bold text-slate-700 uppercase mb-1">Roll Number (Student) <span class="text-red-500">*</span></label>
-          <input type="text" id="portal-user-input" placeholder="e.g. 23CS101" class="w-full px-3 py-2 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary font-mono">
+      <!-- Search Bar with Mic & Ask -->
+      <div class="flex gap-2 items-center">
+        <div class="relative flex-1">
+          <input id="ai-assistant-input" type="text" placeholder="Type or speak (e.g., 'Operating Systems lab manual', 'Mr. Roopak papers', 'GATE CS syllabus')..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-outline-variant/60 bg-white text-sm text-primary focus:border-primary focus:ring-2 focus:ring-secondary/40 outline-none transition-all" onkeyup="if(event.key==='Enter')executeAiAssistantQuery()">
+          <span class="material-symbols-outlined absolute left-3 top-2.5 text-outline text-[20px] pointer-events-none">search</span>
         </div>
-        <div>
-          <label class="block text-[11px] font-bold text-slate-700 uppercase mb-1">Password / Institutional PIN <span class="text-red-500">*</span></label>
-          <input type="password" id="portal-pin-input" placeholder="Enter PIN / Password (min 6 chars)" class="w-full px-3 py-2 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary font-mono">
-        </div>
-        <button onclick="handlePortalLoginSubmit()" class="w-full py-2.5 bg-primary text-white rounded-lg text-xs font-bold hover:bg-primary-container transition-colors shadow-sm flex items-center justify-center gap-1.5">
-          <span class="material-symbols-outlined text-[16px]">vpn_key</span>
-          <span>Authenticate &amp; Enter Portal →</span>
+        <button id="ai-mic-btn" onclick="toggleVoiceRecognition()" class="p-2.5 rounded-xl border border-outline-variant/60 bg-white hover:bg-surface-container text-primary transition-colors flex items-center justify-center shrink-0 shadow-sm" title="Click to speak (Voice Search)">
+          <span class="material-symbols-outlined text-[22px]" id="ai-mic-icon">mic</span>
         </button>
+        <button onclick="executeAiAssistantQuery()" class="px-5 py-2.5 bg-primary text-white font-semibold text-sm rounded-xl hover:bg-primary-container transition-colors shadow shrink-0">
+          Ask
+        </button>
+      </div>
+
+      <!-- Quick Prompt Chips -->
+      <div class="space-y-1.5">
+        <span class="text-xs font-semibold text-outline uppercase tracking-wider">Quick Inquiries:</span>
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="setAiQueryChip('Operating Systems Lab Manual')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">💻 OS Lab Manual</button>
+          <button onclick="setAiQueryChip('Mr. Roopak C M Publications')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">📄 Mr. Roopak Publications</button>
+          <button onclick="setAiQueryChip('GATE Computer Science Question Papers')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">🎓 GATE CS PYQs</button>
+          <button onclick="setAiQueryChip('Cloud Computing Syllabus 20CS51')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">☁️ Cloud Syllabus</button>
+          <button onclick="setAiQueryChip('Dr. Karpagam G R Research')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">🔬 Dr. Karpagam Research</button>
+          <button onclick="setAiQueryChip('TANCET CEETA-PG Exam')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">🏛️ TANCET / CEETA-PG</button>
+        </div>
+      </div>
+
+      <!-- Results Area -->
+      <div id="ai-assistant-results" class="space-y-3 pt-2">
+        <div class="p-4 rounded-xl bg-white border border-outline-variant/30 space-y-2">
+          <div class="flex items-center gap-2 text-primary font-bold text-sm">
+            <span class="material-symbols-outlined text-secondary text-[20px]">lightbulb</span>
+            <span>Welcome to the Student Digital Knowledge Assistant</span>
+          </div>
+          <p class="text-xs text-on-surface-variant leading-relaxed">
+            Ask about any course syllabus, laboratory manual, faculty research dossier, journal publication, or competitive examination gateway. Use either typed input or tap the microphone to speak your question.
+          </p>
+        </div>
       </div>
     </div>
 
-    <!-- Authenticated Logged-In State View -->
-    <div id="portal-logged-in-view" class="p-6 space-y-4 text-xs hidden">
-      <div class="flex items-center gap-3 p-3 bg-emerald-50 rounded-xl border border-emerald-200">
-        <div class="w-10 h-10 rounded-full bg-emerald-700 text-white flex items-center justify-center font-bold text-sm" id="logged-user-avatar">
-          ST
-        </div>
-        <div>
-          <div class="font-bold text-slate-900 text-sm" id="logged-user-name">Student (23CS101)</div>
-          <div class="text-[11px] text-emerald-800 font-semibold" id="logged-user-role">Role: B.E. CSE Student • Active Session</div>
-        </div>
-      </div>
-      
-      <div class="space-y-1.5 text-[11px] text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-200">
-        <div><strong>Session Mode:</strong> Verified Prototype Review Session</div>
-        <div><strong>Access Level:</strong> Autonomous CSE Portal, Digital Library &amp; Scholar Dossiers</div>
-        <div><strong>Session Issued:</strong> <span id="portal-session-time" class="font-mono text-slate-800">Active Live Session</span></div>
-      </div>
-
-      <div class="flex gap-2 pt-2">
-        <button onclick="closeModal('portal-login-modal'); showToast('Active demo session verified.');" class="flex-1 py-2 bg-primary text-white font-bold rounded-lg hover:bg-primary-container transition-colors shadow-sm">
-          Continue Exploring Portal
-        </button>
-        <button onclick="handlePortalLogout()" class="px-4 py-2 border border-slate-300 hover:bg-slate-100 font-bold rounded-lg text-slate-700 transition-colors">
-          Logout
-        </button>
-      </div>
+    <!-- Footer Info -->
+    <div class="px-6 py-3 bg-surface-container-low border-t border-outline-variant/30 flex items-center justify-between text-xs text-outline">
+      <span class="flex items-center gap-1">
+        <span class="material-symbols-outlined text-[16px] text-emerald-600">verified</span>
+        Open Student Reference Hub • No Login Required
+      </span>
+      <button onclick="clearAiAssistant()" class="hover:text-primary underline">Clear Results</button>
     </div>
   </div>
 </div>
+
 
 <!-- 6. Department Admissions Gateway Modal (2026–2027) -->
 <div id="admissions-modal" role="dialog" aria-modal="true" aria-label="Department Admissions Gateway" class="fixed inset-0 z-[9999] bg-slate-950/80 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto overscroll-contain" style="display: none;" onclick="if(event.target===this)closeModal('admissions-modal')">
@@ -9176,6 +9264,7 @@ function renderFlipBookPage() {
 // 1. MODAL WINDOW CONTROLLER (WITH COMPLETE BACKGROUND SCROLL LOCK & ACCESSIBILITY)
 // ------------------------------------------------------------------------------
 function openModal(id) {
+  if (id === 'portal-login-modal') id = 'ai-assistant-modal';
   const m = document.getElementById(id);
   if (m) {
     m.style.display = 'flex';
@@ -9188,6 +9277,7 @@ function openModal(id) {
 window.openModal = openModal;
 
 function closeModal(id) {
+  if (id === 'portal-login-modal') id = 'ai-assistant-modal';
   const m = document.getElementById(id);
   if (m) {
     m.style.display = 'none';
@@ -10668,9 +10758,19 @@ if (typeof showView === 'function') {
 }
 
 function initDailyPioneerQuote() {
-  const day = new Date().getDate();
-  const keys = ['turing', 'hopper', 'ritchie'];
-  const todayKey = keys[day % 3];
+  var now = new Date();
+  var startOfYear = new Date(now.getFullYear(), 0, 0);
+  var diff = now - startOfYear;
+  var dayOfYear = Math.floor(diff / (1000 * 60 * 60 * 24));
+  var keys = ['turing', 'hopper', 'ritchie', 'lovelace', 'linus', 'shannon', 'knuth', 'tim', 'liskov'];
+  var todayKey = keys[dayOfYear % keys.length];
+
+  var dateBadge = document.getElementById('pioneer-date-badge');
+  if (dateBadge) {
+    var options = { month: 'short', day: 'numeric', year: 'numeric' };
+    dateBadge.textContent = 'Daily Technical Legend • Today: ' + now.toLocaleDateString('en-US', options);
+  }
+
   if (typeof setPioneerQuote === 'function') {
     setPioneerQuote(todayKey);
   }
@@ -10730,6 +10830,16 @@ function filterHomeCluster(cluster, btn) {
 window.filterHomeCluster = filterHomeCluster;
 </script>
 
+
+<!-- Floating AI Library Assistant Button (Text & Voice) -->
+<button onclick="openModal('ai-assistant-modal')" class="fixed bottom-6 right-6 z-40 bg-primary text-on-primary hover:bg-primary-container px-4 py-3 rounded-full shadow-2xl border-2 border-secondary flex items-center gap-2.5 group transition-all transform hover:scale-105 active:scale-95 focus:outline-none" title="Ask AI Library Assistant (Voice & Text)">
+  <span class="material-symbols-outlined text-[24px] text-secondary group-hover:rotate-12 transition-transform">smart_toy</span>
+  <span class="text-label-md font-bold tracking-wide hidden sm:inline text-white">AI Assistant</span>
+  <span class="flex h-2.5 w-2.5 relative">
+    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+  </span>
+</button>
 
 </body>
 </html>
