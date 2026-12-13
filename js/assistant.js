@@ -4,7 +4,7 @@ let aiFaculty = [];
 let aiCourses = [];
 
 // Fetch index data
-fetch('data/faculty.json').then(r => r.json()).then(d => aiFaculty = d).catch(() => {});
+fetch('data/faculty.json?v=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(d => aiFaculty = d).catch(() => {});
 fetch('data/library.json').then(r => r.json()).then(d => aiCourses = d.courses || []).catch(() => {});
 
 // Inject Assistant HTML into body
@@ -153,7 +153,7 @@ function processAssistantQuery(query) {
   if (q.includes('roopak') || q.includes('cmr')) {
     const f = aiFaculty.find(fac => fac.id === 27) || {
       id: 27,
-      title: "Mr. C. M. Roopak",
+      title: "Mr. ROOPAK C M",
       designation: "Assistant Professor",
       research_areas: ["Artificial Intelligence", "NLP", "Digital Libraries"],
       email: "cmr.cse@psgtech.ac.in"
@@ -162,7 +162,7 @@ function processAssistantQuery(query) {
     setTimeout(() => {
       appendBotMessage(`
         <div>
-          <div class="font-bold text-blue-950 text-sm mb-1">${f.title}</div>
+          <div class="font-bold text-blue-950 text-sm mb-1">${f.name}</div>
           <div class="text-[11px] text-amber-800 font-semibold mb-1">${f.designation}</div>
           <div class="text-[11px] text-slate-600 mb-2">Research Focus: ${f.research_areas.join(', ')}</div>
           <div class="p-2 bg-blue-50 rounded border border-blue-200 mb-2">
@@ -260,7 +260,7 @@ function processAssistantQuery(query) {
             ${matchingFaculty.slice(0, 4).map(f => `
               <div class="p-2 bg-slate-50 rounded border border-slate-200 flex justify-between items-center text-[11px]">
                 <div>
-                  <strong class="text-blue-950">${f.title}</strong>
+                  <strong class="text-blue-950">${f.name}</strong>
                   <div class="text-[10px] text-slate-500">${f.designation.split('&')[0].trim()}</div>
                 </div>
                 <a href="flip.html?id=${f.id}" class="px-2 py-1 bg-blue-900 text-white rounded text-[10px] font-semibold">Book 📖</a>
