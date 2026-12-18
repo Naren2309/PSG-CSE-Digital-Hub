@@ -7760,44 +7760,95 @@
     "aicte_id": "1-479586891",
     "auFin": "2689251983",
     "au_fin": "2689251983",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "date_of_joining": "06/01/2023",
+    "experience": "3+ Years",
+    "email": "ssr.cse@psgtech.ac.in",
+    "degrees": "B.E., Ph.D.",
+    "qualifications": [
+      {
+        "raw": "B.E ( Computer Science ) - Anna University - 2005M.E ( Computer Science ) - Anna University - 2010M.B.A ( HR ) - Bharathiar University - 2013",
+        "supervisor": ""
+      },
+      {
+        "raw": "Ph.D (Computer Science ) - Avinashilingam University",
+        "supervisor": "Dr.S.Sivakumari"
+      }
+    ],
     "photo": "images/faculty/C6439.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6439",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Data Mining, Digital System Design, Theory of Computing, Geographic Information Systems",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Data Mining",
+      "Digital System Design",
+      "Theory of Computing",
+      "Geographic Information Systems"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Data Mining",
+      "Operating Systems",
+      "Software Engineering",
+      "Software Testing",
+      "Theory of Computing",
+      "Embedded Systems"
+    ],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Dr. SIVARANJANI S serves as Assistant Professor (Sr. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
+    "bio": "Dr S. Sivaranjani has around 15 years of teaching experience in School of Engineering , Avinashilingam University and has 2 years of Industry experience. She is currently working as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology. She has organized several conferences, workshops and AICTE sponsored seminar. Her research interests include data mining, spatial databases, Geographic information science. Her research publications appeared in various national, international journals and conference proceedings.",
+    "publications": 3,
+    "journals_count": 1,
+    "conferences_count": 2,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 4,
+    "programmes_attended_count": 19,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
+      "publications_count": 3,
+      "journals_count": 1,
+      "conferences_count": 2,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2025": 2,
+      "2026": 1
+    },
+    "journals": [
+      {
+        "journal": "South Eastern European Journal of Public Health",
+        "title": "Multi-Modal Analysis of Parkinson Disease data Using Advanced Deep Learning Techniques",
+        "year": 2025,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Multi-Modal+Analysis+of+Parkinson+Disease+data+Using+Advanced+Deep+Learning+Techniques"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "2026 International Conference on Emerging Trends and Innovations in ICT (ICEI)",
+        "title": "Optimizing Creutzfeldt-Jakob Disease Classifiers: A Technical Evaluation of Max-Abs Scaling with Multiple Algorithms",
+        "date": "09-01-2026",
+        "year": 2026,
+        "role": "Co Author",
+        "venue": "Select",
+        "url": "https://scholar.google.com/scholar?q=Optimizing+Creutzfeldt-Jakob+Disease+Classifiers%3A+A+Technical+Evaluation+of+Max-Abs+Scaling+with+Multiple+Algorithms"
+      },
+      {
+        "conference": "2025 International Conference on Next Generation Computing Systems (ICNGCS)",
+        "title": "Next generation Legal technology for Leveraging Deep Learning and LLMs for Legal Judgment Prediction",
+        "date": "21-08-2025",
+        "year": 2025,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Next+generation+Legal+technology+for+Leveraging+Deep+Learning+and+LLMs+for+Legal+Judgment+Prediction"
+      }
+    ],
     "books": [],
     "contributions": [],
     "patents": [],
@@ -7931,7 +7982,7 @@
     "auFin": "2696481984",
     "au_fin": "2696481984",
     "date_of_joining": "05/06/2023",
-    "experience": "3+ Years",
+    "experience": "17+ Years",
     "email": "gpr.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
@@ -7942,24 +7993,35 @@
     ],
     "photo": "images/faculty/C6476.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6476",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Machine Learning, Big Data Analytics, Database Management System",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Machine Learning",
+      "Big Data Analytics",
+      "Database Management System"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Ms. PRIYA G serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 05/06/2023. Holds B.E..",
+    "subject_expertise": [
+      "Software Engineering",
+      "Database Management System"
+    ],
+    "academic_experience": [
+      "Assistant Professor, Sethu Institute of Technology, Virudhunagar, during ( 06/07/2009 - 30/11/2011 )",
+      "Assistant Professor, Kamaraj college of Engineering and Technology, Virudhunagar, during ( 12/12/2011 - 31/01/2014 )",
+      "Assistant Professor, PSG College of Technology, Coimbatore, during ( 05/06/2023 - Till Date )"
+    ],
+    "memberships": [
+      "Life Member - Indian Society for Technical Education, New Delhi"
+    ],
+    "bio": "I currently serve as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology, with academic qualifications in Computer Science and Engineering and Human Resource Management. I hold a B.E. in Computer Science from Sethu Institute of Technology (Anna University, 2005), an M.E. in Computer Science from Thiagarajar College of Engineering (Anna University, 2008), and an M.B.A. in Human Resources from Madurai Kamaraj University (2011). I joined PSG College of Technology in June 2023 and has several years of teaching experience in higher education. I have also qualified the UGC National Eligibility Test (NET) for Assistant Professor in Computer Science and Applications in April 2023. My areas of subject expertise include Database Management Systems, Data Structures, Design and Analysis of Algorithms and Software Engineering. I am interested in advancing my research in emerging and interdisciplinary areas, particularly Machine Learning, Big Data Analytics, Information Security and Database Management Systems. My academic interests focus on strengthening conceptual understanding, encouraging analytical thinking, and connecting theoretical concepts with practical applications. I aspire to contribute to academic excellence through effective teaching, continuous professional development and research in emerging areas of Computer Science and Engineering.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
-    "awards_count": 0,
+    "awards_count": 1,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_attended_count": 27,
     "metrics": {
       "publications_count": 0,
       "journals_count": 0,
@@ -7967,7 +8029,7 @@
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
-      "awards_count": 0,
+      "awards_count": 1,
       "phd_guided_count": 0
     },
     "yearly_publications": {},
@@ -7977,7 +8039,13 @@
     "contributions": [],
     "patents": [],
     "projects": [],
-    "awards": [],
+    "awards": [
+      {
+        "title": "UGC-NET",
+        "awarded_by": "National Testing Agency",
+        "date": "21/05/2023"
+      }
+    ],
     "phd_guidance": [],
     "scholar_url": "https://scholar.google.com/scholar?q=Ms.+PRIYA+G+PSG+College+of+Technology",
     "scopus_url": "",
@@ -8897,11 +8965,13 @@
     ],
     "photo": "images/faculty/C6679.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6679",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Artificial Intelligence",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Artificial Intelligence"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Artificial Intelligence"
+    ],
     "academic_experience": [],
     "memberships": [],
     "bio": "Ms. ANASWARA C serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 15/06/2026. Holds B.Tech..",
@@ -9039,19 +9109,31 @@
     ],
     "photo": "images/faculty/C6688.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6688",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Cloud Computing, Database Management System, Operating Systems, Parallel and distributed systems, Blockchain AIEnabled 5G Networks",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Cloud Computing",
+      "Database Management System",
+      "Operating Systems",
+      "Parallel and distributed systems",
+      "Blockchain AIEnabled 5G Networks"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Cloud Computing",
+      "Database Management System",
+      "Operating Systems",
+      "Parallel and distributed systems",
+      "Blockchain AIEnabled 5G Networks"
+    ],
     "academic_experience": [],
-    "memberships": [],
-    "bio": "Mrs. SUDHA K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 24/06/2026. Holds B.E..",
+    "memberships": [
+      "Life Member - International Association of Engineers, Hong Kong"
+    ],
+    "bio": "Ms. K. Sudha holds a B.E. and M.E. in Computer Science and Engineering and is currently pursuing her Ph.D. at PSG College of Technology, Anna University. She has over 12 years of teaching experience. Her teaching interests include Database Management Systems, Cloud Computing, Parallel and Distributed Systems, Operating Systems, and 5G Networks. Her research interests include emerging technologies, and she has published research papers in international journals and IEEE conference proceedings, along with patent filings. She has actively participated in various Faculty Development Programmes, workshops, and research initiatives.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 0,
+    "patents_count": 1,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
@@ -9062,7 +9144,7 @@
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 0,
+      "patents_count": 1,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -9072,7 +9154,17 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202641083724",
+        "title": "System for PoEH-Based Secure Resource Allocation in 5G Multi-Access Edge Computing Using Trust-Aware Consensus",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
@@ -9098,8 +9190,8 @@
     "aicte_id": "1-43712691422",
     "auFin": "2629301996",
     "au_fin": "2629301996",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
+    "date_of_joining": "20/07/2026",
+    "experience": "5 Months",
     "email": "",
     "degrees": "Computer Science & Engineering",
     "qualifications": [],
@@ -9112,7 +9204,7 @@
     "subject_expertise": [],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Ms. HAMITHRA JOTHI D serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
+    "bio": "Ms. HAMITHRA JOTHI D serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 20/07/2026. Holds Computer Science & Engineering.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
