@@ -6430,257 +6430,42 @@
     ],
     "photo": "images/faculty/C3247.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3247",
-    "specialization": "Cloud Computing, Cryptography and Network Security, Blockchain",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Cloud Computing",
-      "Cryptography and Network Security",
-      "Blockchain"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Blockchain",
-      "Cryptography and Network Security",
-      "Data Mining",
-      "Database Management Systems",
-      "Distributed Systems"
-    ],
-    "academic_experience": [
-      "Lecturer, PSG College of Technology, Coimbatore, during ( 09/08/2006 - 31/08/2010 )",
-      "Assistant Professor, PSG College of Technology, Coimbatore, during ( 01/09/2010 - 31/12/2013 )",
-      "Assistant Professor (Senior.Grade), PSG College of Technology, Coimbatore, during ( 01/01/2014 - 31/12/2022 )",
-      "Assistant Professor( Selection Grade), PSG College of Technology, Coimbatore, during ( 01/01/2023 - Till Date )"
-    ],
-    "memberships": [
-      "Life Member - INDIAN SOCIETY OF SYSTEMS FOR SCIENCE & ENGINEERING, Thiruvananthapuram",
-      "Member - Association for Computing Machinery, US &Canada"
-    ],
-    "bio": "I have 14 years of teaching experience.My areas of interest are Cryptography and Network Security, Blockchain, Data Mining, Database Management System. Published research papers in National Conferences and International Journals.",
-    "publications": 20,
-    "journals_count": 11,
-    "conferences_count": 9,
+    "subject_expertise": [],
+    "academic_experience": [],
+    "memberships": [],
+    "bio": "Dr. VIJAYALAKSHMI S serves as Assistant Professor (Sl. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 08/09/2006. Holds B.E..",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
-    "awards_count": 1,
+    "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 8,
-    "programmes_attended_count": 25,
+    "programmes_organised_count": 0,
+    "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 20,
-      "journals_count": 11,
-      "conferences_count": 9,
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
-      "awards_count": 1,
+      "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2015": 1,
-      "2016": 2,
-      "2017": 1,
-      "2018": 1,
-      "2020": 2,
-      "2022": 2,
-      "2023": 2,
-      "2024": 4,
-      "2025": 3,
-      "2026": 2
-    },
-    "journals": [
-      {
-        "journal": "Journal of Artificial Intelligence and Capsule Networks",
-        "title": "Natural Language Driven Leave Management Using Lang Chain Agents and Few-Shot Learning",
-        "year": 2026,
-        "role": "Main Author",
-        "volume": "8",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Natural+Language+Driven+Leave+Management+Using+Lang+Chain+Agents+and+Few-Shot+Learning"
-      },
-      {
-        "journal": "Remote Sensing in Earth Systems Sciences",
-        "title": "Deep Learning Based Diabetic Retinopathy Classification using ResNet50",
-        "year": 2026,
-        "role": "Main Author",
-        "volume": "15",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Deep+Learning+Based+Diabetic+Retinopathy+Classification+using+ResNet50"
-      },
-      {
-        "journal": "JRANNS",
-        "title": "Voice-Driven Medical Department Recommendation: Integrating Named Entity Recognition with Distinct Clustering and Multi-Class Classification on Unlabeled and Labeled Data For Enhanced Analysis.",
-        "year": 2025,
-        "role": "Main Author",
-        "volume": "1",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Voice-Driven+Medical+Department+Recommendation%3A+Integrating+Named+Entity+Recognition+with+Distinct+Clustering+and+Multi-Class+Classification+on+Unlabeled+and+Labeled+Data+For+Enhanced+Analysis."
-      },
-      {
-        "journal": "International Journal for Research in Applied Science & Engineering Technology (IJRASET)",
-        "title": "Drowsiness Detection Using CNN-LSTM",
-        "year": 2025,
-        "role": "Main Author",
-        "volume": "13",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Drowsiness+Detection+Using+CNN-LSTM"
-      },
-      {
-        "journal": "Journal of Electrical Engineering and Automation",
-        "title": "Automated Water Level Monitoring System using Arduino and GSM Module",
-        "year": 2023,
-        "role": "Co Author",
-        "volume": "5",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Automated+Water+Level+Monitoring+System+using+Arduino+and+GSM+Module"
-      },
-      {
-        "journal": "Journal of Innovative Image Processing",
-        "title": "Face Detection and Recognition using Machine Learning Techniques",
-        "year": 2023,
-        "role": "Main Author",
-        "volume": "4",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Face+Detection+and+Recognition+using+Machine+Learning+Techniques"
-      },
-      {
-        "journal": "International Journal for Research in Applied Science”, Engineering Technology (IJRASET)",
-        "title": "Blockchain Technology and its Applications - An Overview",
-        "year": 2020,
-        "role": "Co Author",
-        "volume": "8",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Blockchain+Technology+and+its+Applications+-+An+Overview"
-      },
-      {
-        "journal": "International Journal of Engineering and Advanced Technology (IJEAT)",
-        "title": "Using Petri-Net for Modeling and Formal Verification of Crypto-security in Driverless Vehicles",
-        "year": 2020,
-        "role": "Main Author",
-        "volume": "9",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Using+Petri-Net+for+Modeling+and+Formal+Verification+of+Crypto-security+in+Driverless+Vehicles"
-      },
-      {
-        "journal": "International Journal of Enterprise Network Management",
-        "title": "Authentication as a service in cloud from a fuzzy perspective",
-        "year": 2018,
-        "role": "Main Author",
-        "volume": "9",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Authentication+as+a+service+in+cloud+from+a+fuzzy+perspective"
-      },
-      {
-        "journal": "iNDERSCIENCE - Electronic Government, An International Journal,",
-        "title": "Secure online voting system in cloud",
-        "year": 2017,
-        "role": "Main Author",
-        "volume": "10",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Secure+online+voting+system+in+cloud"
-      },
-      {
-        "journal": "Asian Journal of Information Technology",
-        "title": "An Agent Based Online Voting System in Cloud Using Blind Signature",
-        "year": 2016,
-        "role": "Main Author",
-        "volume": "15",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=An+Agent+Based+Online+Voting+System+in+Cloud+Using+Blind+Signature"
-      }
-    ],
-    "conferences": [
-      {
-        "conference": "https://ieeexplore.ieee.org/document/11377685",
-        "title": "Machine Learning Driven Predictive Maintenance System for Failure Detection",
-        "date": "04-12-2025",
-        "year": 2025,
-        "role": "Main Author",
-        "venue": "PSG College of Technology, Coimbatore",
-        "url": "https://scholar.google.com/scholar?q=Machine+Learning+Driven+Predictive+Maintenance+System+for+Failure+Detection"
-      },
-      {
-        "conference": "International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering (ICSSEECC)",
-        "title": "Network Intrusion Detection in Simulated Military Environment Using Machine Learning and Blockchain",
-        "date": "28-06-2024",
-        "year": 2024,
-        "role": "Main Author",
-        "venue": "Department of Electronics and Communication Engineering PSG Institute of Technology and Applied Research, Coimbatore",
-        "url": "https://scholar.google.com/scholar?q=Network+Intrusion+Detection+in+Simulated+Military+Environment+Using+Machine+Learning+and+Blockchain"
-      },
-      {
-        "conference": "Proceedings of International Conference on Paradigms of Communication, Computing and Data Analytics",
-        "title": "Secure Sharing of Electronic Health Records Using Smart Contracts and Role-Based Access Control",
-        "date": "20-04-2024",
-        "year": 2024,
-        "role": "Co Author",
-        "venue": "Pt. Lalit Mohan Sharma Campus, Rishikesh, Sri Dev Suman Uttarakhand University, Uttarakhand, India",
-        "url": "https://scholar.google.com/scholar?q=Secure+Sharing+of+Electronic+Health+Records+Using+Smart+Contracts+and+Role-Based+Access+Control"
-      },
-      {
-        "conference": "IEEE 10th International Conference on Advanced Computing and Communication Systems (ICACCS-2004)",
-        "title": "Electronic Medical Record Sharing Using Blockchain in India",
-        "date": "16-03-2024",
-        "year": 2024,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Electronic+Medical+Record+Sharing+Using+Blockchain+in+India"
-      },
-      {
-        "conference": "IEEE 10th International Conference on Advanced Computing and Communication Systems (ICACCS-2004)",
-        "title": "Analysis of Students Attention in Online Learning from Electroencephalogram Based Brain Control Interfaces Data",
-        "date": "15-03-2024",
-        "year": 2024,
-        "role": "Main Author",
-        "venue": "Select",
-        "url": "https://scholar.google.com/scholar?q=Analysis+of+Students+Attention+in+Online+Learning+from+Electroencephalogram+Based+Brain+Control+Interfaces+Data"
-      },
-      {
-        "conference": "International Conference on Automation, Computing and Renewable Systems (ICACRS 2022)",
-        "title": "Attribute based Encryption in Healthcare Application",
-        "date": "13-12-2022",
-        "year": 2022,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Attribute+based+Encryption+in+Healthcare+Application"
-      },
-      {
-        "conference": "International Conference on Automation, Computing and Renewable Systems (ICACRS 2022)",
-        "title": "Data Privatization and Security using Bit Plane Complexity Segmentation",
-        "date": "13-12-2022",
-        "year": 2022,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Data+Privatization+and+Security+using+Bit+Plane+Complexity+Segmentation"
-      },
-      {
-        "conference": "National Conference on Data Intensive Computing",
-        "title": "Multifactor Authentication in banking",
-        "date": "29-04-2016",
-        "year": 2016,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Multifactor+Authentication+in+banking"
-      },
-      {
-        "conference": "Conference on Research Issues in Computing(CRIC2015)",
-        "title": "Biometric Authentication System based on Facial Expressions",
-        "date": "25-04-2015",
-        "year": 2015,
-        "role": "Co Author",
-        "venue": "Dept . of CSE, PSG College of Technology",
-        "url": "https://scholar.google.com/scholar?q=Biometric+Authentication+System+based+on+Facial+Expressions"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
     "books": [],
     "contributions": [],
     "patents": [],
     "projects": [],
-    "awards": [
-      {
-        "title": "best paper Award and outstanding presentation",
-        "awarded_by": "IEEE & Sri Eshwar college of Engineering",
-        "date": "15/03/2024"
-      }
-    ],
+    "awards": [],
     "phd_guidance": [],
     "scholar_url": "https://scholar.google.co.in/citations?view_op=list_works&hl=en&hl=en&user=QPmSeNYAAAAJ",
     "scopus_url": "",
@@ -7776,79 +7561,37 @@
     ],
     "photo": "images/faculty/C6439.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6439",
-    "specialization": "Data Mining, Digital System Design, Theory of Computing, Geographic Information Systems",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Data Mining",
-      "Digital System Design",
-      "Theory of Computing",
-      "Geographic Information Systems"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Data Mining",
-      "Operating Systems",
-      "Software Engineering",
-      "Software Testing",
-      "Theory of Computing",
-      "Embedded Systems"
-    ],
+    "subject_expertise": [],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Dr S. Sivaranjani has around 15 years of teaching experience in School of Engineering , Avinashilingam University and has 2 years of Industry experience. She is currently working as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology. She has organized several conferences, workshops and AICTE sponsored seminar. Her research interests include data mining, spatial databases, Geographic information science. Her research publications appeared in various national, international journals and conference proceedings.",
-    "publications": 3,
-    "journals_count": 1,
-    "conferences_count": 2,
+    "bio": "Dr. SIVARANJANI S serves as Assistant Professor (Sr. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 06/01/2023. Holds B.E., Ph.D..",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 4,
-    "programmes_attended_count": 19,
+    "programmes_organised_count": 0,
+    "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 3,
-      "journals_count": 1,
-      "conferences_count": 2,
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2025": 2,
-      "2026": 1
-    },
-    "journals": [
-      {
-        "journal": "South Eastern European Journal of Public Health",
-        "title": "Multi-Modal Analysis of Parkinson Disease data Using Advanced Deep Learning Techniques",
-        "year": 2025,
-        "role": "Co Author",
-        "volume": "0",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Multi-Modal+Analysis+of+Parkinson+Disease+data+Using+Advanced+Deep+Learning+Techniques"
-      }
-    ],
-    "conferences": [
-      {
-        "conference": "2026 International Conference on Emerging Trends and Innovations in ICT (ICEI)",
-        "title": "Optimizing Creutzfeldt-Jakob Disease Classifiers: A Technical Evaluation of Max-Abs Scaling with Multiple Algorithms",
-        "date": "09-01-2026",
-        "year": 2026,
-        "role": "Co Author",
-        "venue": "Select",
-        "url": "https://scholar.google.com/scholar?q=Optimizing+Creutzfeldt-Jakob+Disease+Classifiers%3A+A+Technical+Evaluation+of+Max-Abs+Scaling+with+Multiple+Algorithms"
-      },
-      {
-        "conference": "2025 International Conference on Next Generation Computing Systems (ICNGCS)",
-        "title": "Next generation Legal technology for Leveraging Deep Learning and LLMs for Legal Judgment Prediction",
-        "date": "21-08-2025",
-        "year": 2025,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Next+generation+Legal+technology+for+Leveraging+Deep+Learning+and+LLMs+for+Legal+Judgment+Prediction"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
     "books": [],
     "contributions": [],
     "patents": [],
@@ -8711,7 +8454,7 @@
   {
     "id": 29,
     "fac_id": "948",
-    "fac_code": "C6675",
+    "fac_code": "C6650",
     "name": "Mrs. KARTHIKA L",
     "designation": "Assistant Professor",
     "category": "asst",
@@ -8722,34 +8465,40 @@
     "aicte_id": "1-47948893432",
     "auFin": "2713971991",
     "au_fin": "2713971991",
-    "date_of_joining": "12/06/2026",
-    "experience": "6 Months",
-    "email": "lkt.cse@psgtech.ac.in",
+    "date_of_joining": "01/12/2025",
+    "experience": "7+ Years",
+    "email": "mns.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
       {
-        "raw": "B.E ( Computer Science ) - Kalaignar Karunanidhi Institute of Technology, Coimbatore - 2015M.E ( Computer Science ) - PSG College of Technology, Coimbatore - 2026",
-        "supervisor": ""
+        "raw": "B.E ( Computer Science ) - University College of Engineering Nagercoil - 2016M.E ( Computer Science ) - Anna University-Regional Campus, Tirunelveli - 2018Ph.D (Computer Science ) - Anna University Tirunelveli - 29/07/2026",
+        "supervisor": "Dr.J.Jesu Vedha Nayahi"
       }
     ],
-    "photo": "images/faculty/C6675.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6675",
-    "specialization": "Image Processing, Deep Learning",
+    "photo": "images/faculty/C6650.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6650",
+    "specialization": "Blockchain, Cryptography and Network Security, Cyber security, Internet of Things (IoT)",
     "research_areas": [
-      "Image Processing",
-      "Deep Learning"
+      "Blockchain",
+      "Cryptography and Network Security",
+      "Cyber security",
+      "Internet of Things (IoT)"
     ],
     "subject_expertise": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Deep Learning",
-      "Evolutionary Computing Techniques"
+      "Blockchain",
+      "Internet of Things (IoT)",
+      "Cryptography and Network Security",
+      "Operating Systems"
     ],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Karthika L. completed her B.E. in Computer Science and Engineering from Kalaignar Karunanidhi Institute of Technology, Coimbatore, in 2015, where she was recognized as a top-performing student during her pre-final and final years. She completed her M.E. in Computer Science and Engineering at PSG College of Technology, Coimbatore, in 2026. Based on her meritorious performance in CEETA, she was awarded the CEETA Scholarship by the Government of Tamil Nadu to pursue her postgraduate studies. She graduated with a CGPA of 9.07 and secured Second Rank in the M.E. CSE (2024–2026) batch. She was also honored with the Achiever Award for the M.E. CSE 2026 batch in recognition of her curricular, co-curricular, and extracurricular achievements. Her research interests include Artificial Intelligence and Machine Learning, with a particular focus on Deep learning-based Industrial Anomaly Detection.",
-    "publications": 1,
-    "journals_count": 1,
+    "academic_experience": [
+      "Teaching Fellow, Anna University MIT Campus, Chrompet, during ( 05/07/2019 - 10/07/2023 )"
+    ],
+    "memberships": [
+      "Life Member - Indian Society for Technical Education, New Delhi"
+    ],
+    "bio": "Ms. C. M. Naga Sudha is currently working as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology, since December 1, 2025. She has three years of teaching experience. She has published book chapters and research papers in reputed journals. She has also successfully completed NPTEL certification courses in IoT and Blockchain.",
+    "publications": 0,
+    "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
     "patents_count": 0,
@@ -8759,8 +8508,8 @@
     "programmes_organised_count": 0,
     "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 1,
-      "journals_count": 1,
+      "publications_count": 0,
+      "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
       "patents_count": 0,
@@ -8768,20 +8517,8 @@
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2026": 1
-    },
-    "journals": [
-      {
-        "journal": "Research Journal Of Textile And Apparel",
-        "title": "Fabric defect image synthesis using GANs: Quality assessment and defect detection performance",
-        "year": 2026,
-        "role": "Main Author",
-        "volume": "0",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Fabric+defect+image+synthesis+using+GANs%3A+Quality+assessment+and+defect+detection+performance"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
     "conferences": [],
     "books": [],
     "contributions": [],
@@ -8789,7 +8526,7 @@
     "projects": [],
     "awards": [],
     "phd_guidance": [],
-    "scholar_url": "https://scholar.google.com/citations?hl=en&user=add3ol4AAAAJ",
+    "scholar_url": "https://scholar.google.com/citations?user=bp6qZ4kAAAAJ&hl=en",
     "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=60234641200",
     "scopus_id": "60234641200",
     "orcid_id": "",
@@ -9109,31 +8846,19 @@
     ],
     "photo": "images/faculty/C6688.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6688",
-    "specialization": "Cloud Computing, Database Management System, Operating Systems, Parallel and distributed systems, Blockchain AIEnabled 5G Networks",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Cloud Computing",
-      "Database Management System",
-      "Operating Systems",
-      "Parallel and distributed systems",
-      "Blockchain AIEnabled 5G Networks"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Cloud Computing",
-      "Database Management System",
-      "Operating Systems",
-      "Parallel and distributed systems",
-      "Blockchain AIEnabled 5G Networks"
-    ],
+    "subject_expertise": [],
     "academic_experience": [],
-    "memberships": [
-      "Life Member - International Association of Engineers, Hong Kong"
-    ],
-    "bio": "Ms. K. Sudha holds a B.E. and M.E. in Computer Science and Engineering and is currently pursuing her Ph.D. at PSG College of Technology, Anna University. She has over 12 years of teaching experience. Her teaching interests include Database Management Systems, Cloud Computing, Parallel and Distributed Systems, Operating Systems, and 5G Networks. Her research interests include emerging technologies, and she has published research papers in international journals and IEEE conference proceedings, along with patent filings. She has actively participated in various Faculty Development Programmes, workshops, and research initiatives.",
+    "memberships": [],
+    "bio": "Mrs. SUDHA K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 24/06/2026. Holds B.E..",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 1,
+    "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
@@ -9144,7 +8869,7 @@
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 1,
+      "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -9154,17 +8879,7 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [
-      {
-        "role": "Co Investigator",
-        "application_no": "202641083724",
-        "title": "System for PoEH-Based Secure Resource Allocation in 5G Multi-Access Edge Computing Using Trust-Aware Consensus",
-        "level": "National",
-        "registered_with": "",
-        "year": 2026,
-        "status": "Published"
-      }
-    ],
+    "patents": [],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
