@@ -7749,7 +7749,7 @@
   {
     "id": 18,
     "fac_id": "807",
-    "fac_code": "C6553",
+    "fac_code": "C6439",
     "name": "Dr. SIVARANJANI S",
     "designation": "Assistant Professor (Sr. Gr.)",
     "category": "asst",
@@ -7760,53 +7760,95 @@
     "aicte_id": "1-479586891",
     "auFin": "2689251983",
     "au_fin": "2689251983",
-    "date_of_joining": "15/07/2024",
-    "experience": "27+ Years",
-    "email": "asg.cse@psgtech.ac.in",
-    "degrees": "B.E.",
+    "date_of_joining": "06/01/2023",
+    "experience": "3+ Years",
+    "email": "ssr.cse@psgtech.ac.in",
+    "degrees": "B.E., Ph.D.",
     "qualifications": [
       {
-        "raw": "B.E ( Computer Science ) - Institute of Road and Transport Technology,Bharathiar University - 1999M.E ( Computer Science ) - Government college Of Technology,Anna University - 2006",
+        "raw": "B.E ( Computer Science ) - Anna University - 2005M.E ( Computer Science ) - Anna University - 2010M.B.A ( HR ) - Bharathiar University - 2013",
         "supervisor": ""
+      },
+      {
+        "raw": "Ph.D (Computer Science ) - Avinashilingam University",
+        "supervisor": "Dr.S.Sivakumari"
       }
     ],
-    "photo": "images/faculty/C6553.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6553",
-    "specialization": "Computer Science & Engineering",
+    "photo": "images/faculty/C6439.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6439",
+    "specialization": "Data Mining, Digital System Design, Theory of Computing, Geographic Information Systems",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Data Mining",
+      "Digital System Design",
+      "Theory of Computing",
+      "Geographic Information Systems"
     ],
-    "subject_expertise": [],
-    "academic_experience": [
-      "Lecturer, Sree Narayana Guru Institute of Technology, Kuniamthur, during ( 01/07/1999 - 30/05/2000 )",
-      "Lecturer, Sri Krishna College of Engineering and Techoloy @TEcinoly, Coimbatore, during ( 31/12/2000 - 30/04/2007 )",
-      "Assistant Professor, SNS College of Technology, Coimbatore, during ( 04/01/2009 - 12/05/2011 )"
+    "subject_expertise": [
+      "Data Mining",
+      "Operating Systems",
+      "Software Engineering",
+      "Software Testing",
+      "Theory of Computing",
+      "Embedded Systems"
     ],
+    "academic_experience": [],
     "memberships": [],
-    "bio": "Dr. SIVARANJANI S serves as Assistant Professor (Sr. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 15/07/2024. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
+    "bio": "Dr S. Sivaranjani has around 15 years of teaching experience in School of Engineering , Avinashilingam University and has 2 years of Industry experience. She is currently working as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology. She has organized several conferences, workshops and AICTE sponsored seminar. Her research interests include data mining, spatial databases, Geographic information science. Her research publications appeared in various national, international journals and conference proceedings.",
+    "publications": 3,
+    "journals_count": 1,
+    "conferences_count": 2,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 1,
+    "programmes_organised_count": 4,
+    "programmes_attended_count": 19,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
+      "publications_count": 3,
+      "journals_count": 1,
+      "conferences_count": 2,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2025": 2,
+      "2026": 1
+    },
+    "journals": [
+      {
+        "journal": "South Eastern European Journal of Public Health",
+        "title": "Multi-Modal Analysis of Parkinson Disease data Using Advanced Deep Learning Techniques",
+        "year": 2025,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Multi-Modal+Analysis+of+Parkinson+Disease+data+Using+Advanced+Deep+Learning+Techniques"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "2026 International Conference on Emerging Trends and Innovations in ICT (ICEI)",
+        "title": "Optimizing Creutzfeldt-Jakob Disease Classifiers: A Technical Evaluation of Max-Abs Scaling with Multiple Algorithms",
+        "date": "09-01-2026",
+        "year": 2026,
+        "role": "Co Author",
+        "venue": "Select",
+        "url": "https://scholar.google.com/scholar?q=Optimizing+Creutzfeldt-Jakob+Disease+Classifiers%3A+A+Technical+Evaluation+of+Max-Abs+Scaling+with+Multiple+Algorithms"
+      },
+      {
+        "conference": "2025 International Conference on Next Generation Computing Systems (ICNGCS)",
+        "title": "Next generation Legal technology for Leveraging Deep Learning and LLMs for Legal Judgment Prediction",
+        "date": "21-08-2025",
+        "year": 2025,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Next+generation+Legal+technology+for+Leveraging+Deep+Learning+and+LLMs+for+Legal+Judgment+Prediction"
+      }
+    ],
     "books": [],
     "contributions": [],
     "patents": [],
@@ -8366,46 +8408,69 @@
     "aicte_id": "1-9311107110",
     "auFin": "2629861996",
     "au_fin": "2629861996",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "date_of_joining": "06/06/2025",
+    "experience": "6+ Years",
+    "email": "kac.cse@psgtech.ac.in",
+    "degrees": "B.E.",
+    "qualifications": [
+      {
+        "raw": "B.E ( Computer Science ) - Sri Ramakrishna Engineering College - 2018M.E ( Software Engineering ) - PSG College of Technology - 2020",
+        "supervisor": ""
+      }
+    ],
     "photo": "images/faculty/C6611.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6611",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Machine Learning",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Machine Learning"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Ms. ARCHANA K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
-    "publications": 0,
+    "subject_expertise": [
+      "Software Engineering",
+      "Data Structures",
+      "Database Management System"
+    ],
+    "academic_experience": [
+      "Assistant Professor, Sri Ramakrishna Engineering College, Coimbatore, during ( 07/12/2020 - 30/05/2025 )"
+    ],
+    "memberships": [
+      "Life Member - International Association of Engineers, Hong Kong"
+    ],
+    "bio": "Ms. K. Archana is currently working as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology, Coimbatore, since June 2025. She holds a Master’s degree in Software Engineering (with distinction) from PSG College of Technology (2020) and a Bachelor’s degree in Computer Science and Engineering from Sri Ramakrishna Engineering College, Coimbatore (2018). She has 4.5 years of teaching experience. She has published research papers in international journals, including two Scopus-indexed publications. Ms. Archana has actively participated in several webinars, FDP’s and workshops. She has completed various online certification courses through platforms like Coursera, edX, Infosys Springboard, and holds a BEC Certificate from Cambridge University. She is also a life member of ISTE and IAENG.",
+    "publications": 1,
     "journals_count": 0,
     "conferences_count": 0,
-    "books_count": 0,
+    "books_count": 1,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_attended_count": 10,
     "metrics": {
-      "publications_count": 0,
+      "publications_count": 1,
       "journals_count": 0,
       "conferences_count": 0,
-      "books_count": 0,
+      "books_count": 1,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
+    "yearly_publications": {
+      "2026": 1
+    },
     "journals": [],
     "conferences": [],
     "books": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "",
+        "author": "A. Saran Kumar, Assistant Professor M. Karthiga, N. Janani, Assistant Professor Ms.Archana K R. Logeswari Saranya, Research Scholar S. Sankarananth, Assistant Professor",
+        "nature": "Chapter",
+        "date": "27-02-2026",
+        "year": 2026
+      }
+    ],
     "patents": [],
     "projects": [],
     "awards": [],
