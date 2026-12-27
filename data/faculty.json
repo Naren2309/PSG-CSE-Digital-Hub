@@ -7896,66 +7896,33 @@
     "subject_expertise": [],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Dr. Kirthika K.M. is a distinguished Computer Science professional who seamlessly blends academic excellence with entrepreneurial innovation. With a Ph.D. in Information and Communication Engineering, she pioneers machine learning applications in auditory signal processing. Her research portfolio spans AI-driven healthcare solutions, sustainable energy systems, and IoT applications. A multiple patent holder and international award recipient, she transforms theoretical concepts into practical innovations, nurturing the next generation of tech entrepreneurs and researchers.",
-    "publications": 2,
-    "journals_count": 1,
-    "conferences_count": 1,
+    "bio": "Dr. KIRTHIKA KM serves as Assistant Professor (Sr. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 02/06/2025. Holds B.E..",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 1,
+    "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
     "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 2,
-      "journals_count": 1,
-      "conferences_count": 1,
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 1,
+      "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2025": 1,
-      "2026": 1
-    },
-    "journals": [
-      {
-        "journal": "Circuits Systems And Signal Processing",
-        "title": "Fused Perceptron and Multi-Kernel Extreme Learning for Hearing Sensitivity Level Detection with Auditory Evoked Potentials",
-        "year": 2025,
-        "role": "Main Author",
-        "volume": "44",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Fused+Perceptron+and+Multi-Kernel+Extreme+Learning+for+Hearing+Sensitivity+Level+Detection+with+Auditory+Evoked+Potentials"
-      }
-    ],
-    "conferences": [
-      {
-        "conference": "Lecture Notes in NSmart Computing Paradigms: Intelligent Solutions for Sustainable Wellbeingetworks and Systems",
-        "title": "Deep Learning-Based U-Net Enhancement for Breast Cancer Segmentation",
-        "date": "15-01-2026",
-        "year": 2026,
-        "role": "Co Author",
-        "venue": "Outside India",
-        "url": "https://scholar.google.com/scholar?q=Deep+Learning-Based+U-Net+Enhancement+for+Breast+Cancer+Segmentation"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [
-      {
-        "role": "Co Investigator",
-        "application_no": "202641044776",
-        "title": "A SYSTEM WITH MULTI SENSOR CONSENSUS TAILGATING DETECTION USING VIDEO ANALYTICS AND DOOR EVENT SIGNAL",
-        "level": "National",
-        "registered_with": "",
-        "year": 2026,
-        "status": "Published"
-      }
-    ],
+    "patents": [],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
@@ -8953,28 +8920,21 @@
     "aicte_id": "1-47948893375",
     "auFin": "2730342001",
     "au_fin": "2730342001",
-    "date_of_joining": "15/06/2026",
-    "experience": "6 Months",
+    "date_of_joining": "",
+    "experience": "Faculty Member",
     "email": "",
-    "degrees": "B.Tech.",
-    "qualifications": [
-      {
-        "raw": "B.Tech ( Computer Science and Engineering ) - APJ Abdul Kalam Technological University - 2024M.Tech ( Computer Science and Engineering ) - NSS College of Engineering - 2026",
-        "supervisor": ""
-      }
-    ],
+    "degrees": "Computer Science & Engineering",
+    "qualifications": [],
     "photo": "images/faculty/C6679.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6679",
-    "specialization": "Artificial Intelligence",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Artificial Intelligence"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Artificial Intelligence"
-    ],
+    "subject_expertise": [],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Ms. ANASWARA C serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 15/06/2026. Holds B.Tech..",
+    "bio": "Ms. ANASWARA C serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
@@ -9086,7 +9046,7 @@
   {
     "id": 34,
     "fac_id": "962",
-    "fac_code": "C6688",
+    "fac_code": "C6686",
     "name": "Mrs. SUDHA K",
     "designation": "Assistant Professor",
     "category": "asst",
@@ -9097,43 +9057,31 @@
     "aicte_id": "1-7350091228",
     "auFin": "NA",
     "au_fin": "NA",
-    "date_of_joining": "24/06/2026",
+    "date_of_joining": "19/06/2026",
     "experience": "6 Months",
-    "email": "ksa.cse@psgtech.ac.in",
+    "email": "",
     "degrees": "B.E.",
     "qualifications": [
       {
-        "raw": "B.E ( Computer Science ) - Institute of Road and Transport Technology - 2009M.E ( Computer Science ) - 2014",
+        "raw": "B.E ( Computer Science ) - University college of engineering(BIT CAMPUS),Trichy - 2024M.E ( Computer Science ) - Government College of Technology, Coimbatore - 2026",
         "supervisor": ""
       }
     ],
-    "photo": "images/faculty/C6688.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6688",
-    "specialization": "Cloud Computing, Database Management System, Operating Systems, Parallel and distributed systems, Blockchain AIEnabled 5G Networks",
+    "photo": "images/faculty/C6686.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6686",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Cloud Computing",
-      "Database Management System",
-      "Operating Systems",
-      "Parallel and distributed systems",
-      "Blockchain AIEnabled 5G Networks"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Cloud Computing",
-      "Database Management System",
-      "Operating Systems",
-      "Parallel and distributed systems",
-      "Blockchain AIEnabled 5G Networks"
-    ],
+    "subject_expertise": [],
     "academic_experience": [],
-    "memberships": [
-      "Life Member - International Association of Engineers, Hong Kong"
-    ],
-    "bio": "Ms. K. Sudha holds a B.E. and M.E. in Computer Science and Engineering and is currently pursuing her Ph.D. at PSG College of Technology, Anna University. She has over 12 years of teaching experience. Her teaching interests include Database Management Systems, Cloud Computing, Parallel and Distributed Systems, Operating Systems, and 5G Networks. Her research interests include emerging technologies, and she has published research papers in international journals and IEEE conference proceedings, along with patent filings. She has actively participated in various Faculty Development Programmes, workshops, and research initiatives.",
+    "memberships": [],
+    "bio": "Mrs. SUDHA K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 19/06/2026. Holds B.E..",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 1,
+    "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
@@ -9144,7 +9092,7 @@
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 1,
+      "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -9154,17 +9102,7 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [
-      {
-        "role": "Co Investigator",
-        "application_no": "202641083724",
-        "title": "System for PoEH-Based Secure Resource Allocation in 5G Multi-Access Edge Computing Using Trust-Aware Consensus",
-        "level": "National",
-        "registered_with": "",
-        "year": 2026,
-        "status": "Published"
-      }
-    ],
+    "patents": [],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
